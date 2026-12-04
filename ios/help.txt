@@ -1,0 +1,676 @@
+# Powerlifter Help (iPhone)
+
+Powerlifter is a training log for conjugate and Westside-style powerlifting on iPhone, with an Apple Watch companion. This page answers the questions people ask most.
+
+Each answer has its own address: https://powerlifterapp.github.io/ios/ followed by the path on its Link line.
+To reach a person: powerlifterapp@mail.grokbot.com, with the subject "Powerlifter Help (iPhone)".
+
+## Your first workout
+
+### Your first workout, step by step
+Link: your-first-workout.html#your-first-workout-step-by-step
+
+1. Tap **+** on Home.
+2. In **Add Exercise**, search by name (Box squat, Bench press, Deadlift) and tap the lift.
+3. Type the weight on the bar and the reps.
+4. Tap the circle at the end of the row. That logs the set as made. Missed it? Tap its mark again. (With the Dock logger, tap **Made** or **Miss**.)
+5. Add the next lift with **Exercise** at the bottom.
+6. Tap **Finish** at the top.
+7. The workout is on Home now, under the calendar. Tap it any time to read or change it.
+
+That's the whole app on most days. The rest is optional.
+
+### Five things worth knowing on day one
+Link: your-first-workout.html#five-things-worth-knowing-on-day-one
+
+1. **An exercise is what the lift is; a setup is how it's loaded** (bar, bands, chains). You log a setup.
+2. **Type the bar plus plates, never the band tension.** The bands belong to the setup.
+3. **The ⋯ on a lift** (or pressing and holding its name) holds everything else: change the bar or bands, **Edit all sets**, bar speed, delete (**Undo** shows for a few seconds).
+4. **The gear at the top left** (its small square shows KG or LB) holds the unit switch, **Appearance**, **Data controls…** and **Help**.
+5. **Home is your whole history.** Scroll it, or search it by lift or date.
+
+## Getting started
+
+### What happens the first time I open the app?
+Link: getting-started.html#what-happens-the-first-time-i-open-the-app
+
+You choose how you'll use it: **Timer only** or **Workout logging**. If you pick Workout logging, two short pages follow:
+
+1. **About you:** your body weight (kg or lb), whether Powerlifter may read Apple Health (a weight you type is saved to Health) and your calendars, and whether to keep the screen on while you log. Health and Calendars each have an **Allow** button. Leave one alone and tap **Continue** to skip it; you can turn Health on later under **Data controls → Body weight & Health**, Calendars under **Treatment calendars**, and the screen under **Keep the screen on**. Skipping never blocks the rest.
+2. **Bars:** tick the bars your gym has. The straight bar is always on. Powerlifter then makes ready-to-use setups for the main lifts on those bars.
+
+**Skip and use every bar** adds every bar and skips the questions.
+
+### What is Timer only?
+Link: getting-started.html#what-is-timer-only
+
+Timer only gives you the interval timer without the workout log. You can switch to Workout logging later in **Data controls → Mode**, and the bar checklist runs once at that point.
+
+### Where are the settings?
+Link: getting-started.html#where-are-the-settings
+
+Tap the **gear** at the top left of Home, Progress or Library; its small square shows your unit, **KG** or **LB**. It has the unit switch, **Appearance**, **Data controls…** and **Help**. In Timer only (no weights) the gear has no unit square and opens the same menu with **Appearance**, **Data controls…** and **Help**, and no unit switch.
+
+### How do I change the look, the logger, or the timer face?
+Link: getting-started.html#how-do-i-change-the-look-the-logger-or-the-timer-face
+
+Open **Appearance** from the **KG** or **LB** menu. In Timer only, the gear opens that same menu.
+
+- **Style:** Standard, Iron or Clipboard.
+- **Logger:** Classic or Dock. Dock puts the big load up top, with Made and Miss in reach of your thumb.
+- **Timer:** Ring, Scoreboard or Pad.
+- **App icon:** the other Home Screen icons.
+
+Iron, Clipboard, Dock, Scoreboard, Pad and the other icons come with Plus. Standard, Classic and Ring do not.
+
+### Where is help?
+Link: getting-started.html#where-is-help
+
+Tap the **gear** at the top left of Home, Progress or Library, then **Help**. It opens this list, with a search field at the top. In Timer only, the gear is in the same place.
+
+### Can I ask Siri how to do something in Powerlifter?
+Link: getting-started.html#can-i-ask-siri-how-to-do-something-in-powerlifter
+
+Not at the moment. Siri controls the timer only: start, pause, resume, skip, stop, and how much time is left. Say the command and then **in Powerlifter**, like "Pause the timer in Powerlifter". To turn Siri on, go to **Data controls → Siri → Enable Siri integration** and choose Allow.
+
+For how-to answers, open **Help** from the gear at the top left and search.
+
+### How do I switch between kilograms and pounds?
+Link: getting-started.html#how-do-i-switch-between-kilograms-and-pounds
+
+Tap the **gear** at the top left and choose **Change to pounds** or **Change to kilograms**. Everything is stored exactly, so switching never changes your numbers. A new install starts in pounds in the US and kilograms everywhere else.
+
+### Can one lift use kilograms while the rest of the app uses pounds?
+Link: getting-started.html#can-one-lift-use-kilograms-while-the-rest-of-the-app-uses-pounds
+
+Yes, in two ways:
+
+- **Every time you do an exercise:** in **Library**, open the exercise and set **Default unit** to **Kilograms (kg)** or **Pounds (lbs)**. New lifts of that exercise start in that unit. **App default** follows the unit switch in the gear menu.
+- **Just today's lift:** in a workout, tap **⋯** on the lift (or press and hold its title) and choose **Use kilograms** or **Use pounds**. Only that lift changes.
+
+Handy for kettlebells or a competition bar loaded in kilos while your gym's plates are in pounds.
+
+### Can I bring my history over from another app?
+Link: getting-started.html#can-i-bring-my-history-over-from-another-app
+
+Yes, with an AI assistant doing the conversion. There's no direct import from other apps. Go to **Data controls → Backup, import & export → From another app (AI chat)**:
+
+1. Export your history from the other app. A CSV, a spreadsheet or notes all work.
+2. Tap **Copy prompt**, then paste it into ChatGPT, Claude or Gemini along with your file.
+3. Save what it returns as a `.json` file, then import it with **Import a Powerlifter file…**.
+
+Check a few sessions after importing. Importing the same file again skips the days it already added, but days you logged by hand in Powerlifter are not skipped, so import old history before you start logging, or into days you haven't used. The assistant may ask you a question first (a unit, a date format); answer it rather than let it guess.
+
+## Logging a workout
+
+### How do I start a workout?
+Link: logging-a-workout.html#how-do-i-start-a-workout
+
+Tap **+** on Home. The logger opens on a new workout dated now. Tap **Add exercise** to pick a lift. To log a past day, select that day on the calendar first, then tap **+**.
+
+Trained without the app today? Hold **+** and choose **Already done** under Workout. It records the workout without starting anything: nothing goes to Fitness or your Watch. It's dated now; change the time under **Session → Date**.
+Photographed the sheet after training? On the photo screen, hold **Start now** and choose **Already done**, then pick the day (today or earlier). The sheet's lifts arrive as planned sets: nothing is marked made until you mark it.
+
+If your coach writes the plan on paper or a whiteboard, tap the **camera** on Home instead and take a photo of it. Powerlifter reads the sheet and fills in the workout for you to check (see the question about starting a workout from a photo).
+
+### How do I add another lift to this workout?
+Link: logging-a-workout.html#how-do-i-add-another-lift-to-this-workout
+
+At the bottom of the workout, tap **Exercise** and pick the lift. It is added to the workout you already have open.
+
+### How do I log a set?
+Link: logging-a-workout.html#how-do-i-log-a-set
+
+Type the weight and reps in the entry row, then tap the circle at the end of the row to log the set as made. A made set shows a check. Tap that check to open the set: **Made**, **Missed** or **Planned**. Under **Missed**, tap a reason, or on a set of several reps set how many you got (a partial). **Planned** unticks a set you logged too soon. Nothing changes until you choose. Press and hold the entry row's circle to log a miss and pick a reason. With the Dock logger (Plus), tap **Made** or **Miss** instead. Planned sets are checked off one at a time, top to bottom. Made, Miss and delete each offer **Undo** for a few seconds.
+
+### How do I change or delete a set?
+Link: logging-a-workout.html#how-do-i-change-or-delete-a-set
+
+Press and hold the set, then:
+
+- **Edit set** changes that one set.
+- **Delete set** removes it. Made, Miss and delete each offer **Undo** for a few seconds.
+- **Mark as warm-up** or **Mark as working** changes what kind of set it is.
+
+To change reps or weight on every set of the lift, tap **⋯** on the lift (or press and hold its title) and choose **Edit all sets…**. **Reps** is **Keep**, **Set** or **Clear**. **Weight** is those, or **Change by** to add or subtract the same amount. **Pending sets** leaves logged sets alone. **All sets** includes them, and **Include warm-ups** adds the warm-ups. On a logged set, **Clear** leaves the reps and the weight as they are. **Set** for reps writes the reps you made, and skips a missed set. Its weight can still be changed. Tap **Apply**. Logged sets ask you to confirm, and you can undo right after.
+
+### What weight do I type: the bar and plates, or the total with bands?
+Link: logging-a-workout.html#what-weight-do-i-type-the-bar-and-plates-or-the-total-with-bands
+
+Type the **bar plus plates**: the free weight. Bands and chains are part of the setup, so Powerlifter adds them for you where they matter. Your 1RMs and records always count the free weight only.
+
+### How do I log a specialty bar with bands?
+Link: logging-a-workout.html#how-do-i-log-a-specialty-bar-with-bands
+
+Tick the bar on the first **Bars** page. The straight bar stays on. **Skip and use every bar** adds every bar. To add one later, go to **Library → Gym → Bars**.
+
+Adding a bar makes setups for the main lifts that bar is used for. Another lift gets a setup the first time you log it on that bar.
+
+Start the workout and tap **Add exercise**, or **Exercise** at the bottom of a workout you already opened. Pick the lift on that bar, such as box squat on the safety squat bar. If the bands are not already part of the setup, tap **⋯** on the lift (or press and hold its title) and choose **Change bands / chains…**. Type the **bar plus plates**. Powerlifter adds the band tension.
+
+### What does the plate loader show?
+Link: logging-a-workout.html#what-does-the-plate-loader-show
+
+The plates that go on each side of the bar for the weight you're about to lift, drawn on the bar you picked.
+
+**Work back from the plates:** tap the bar to open **Load plates**. It starts from the plates drawn. Tap one of your plates to put a pair on (one plate on a landmine), or a plate on the bar to take that pair off. The total is bar plus plates, no bands or chains. **Use** puts it on the set the bar shows: the weight you typed, else the next planned set. Nothing is logged until you tap the circle, and the bar keeps showing the plates you loaded.
+
+### How do I record bar speed?
+Link: logging-a-workout.html#how-do-i-record-bar-speed
+
+Bar speed is free and works with or without a meter.
+
+- **For one lift today:** tap **⋯** on the lift (or press and hold its title) and choose **Log bar speed today**. Each set gets an **m/s** field. Type the speed from your meter or your coach. Only that lift changes. Bar speed is for a lift on a bar: a bodyweight, timed or distance lift doesn't offer it.
+- **Every time you use a setup:** in **Library**, open the setup and set **Also log** to bar speed. Each new lift on that setup then has the m/s field.
+- **With a supported velocity meter:** turn the meter on, then tap the meter icon at the top of the workout (or **Add a bar-speed meter** on a set) and tap **Connect**. If a free meter is nearby, Powerlifter offers it once by itself. Rep speeds then fill in as you lift, and after the lift you can check them in **Bar speed**: whose reps they were, and drop a bad reading.
+- **On Apple Watch** (Plus): turn the crown to set the m/s on the set.
+
+The meter's own app and Powerlifter can't both be connected at once, so close the maker's app first. Logging never waits on a meter: if it won't connect, just type the speed. If the meter drops during the workout, Powerlifter says so and tries to reconnect to it for two minutes; type the speed meanwhile.
+
+### How do I log a bodyweight lift like pull-ups?
+Link: logging-a-workout.html#how-do-i-log-a-bodyweight-lift-like-pull-ups
+
+Log only the weight you add (or take off with assistance). The lift shows it as **BW+20**, for example. Your body weight comes from the number you saved in **Data controls → Body weight & Health**.
+
+### How do I finish a workout?
+Link: logging-a-workout.html#how-do-i-finish-a-workout
+
+Tap **Finish** in the logger. If you close the logger instead, the workout stays in progress and Home shows a card with **Open** and **Finish**. A workout that's under 15 minutes, with a set still to log or nothing logged, asks whether to save or discard it.
+
+### Can the screen stay on while I log?
+Link: logging-a-workout.html#can-the-screen-stay-on-while-i-log
+
+Yes. Turn on **Data controls → Keep the screen on** (under Training). It is off until you turn it on.
+
+While a started workout is open in the logger, your iPhone stays lit, so you don't have to unlock it between attempts. In a pocket or face down, the screen goes dark and ignores touches. The side button still locks it. It lets go when you leave the logger, tap **Finish**, or switch apps, and after **15 minutes** with nothing logged; your next set holds it again. A planned workout holds once you tap **Start**.
+
+### How do I find an old workout?
+Link: logging-a-workout.html#how-do-i-find-an-old-workout
+
+Home is the calendar plus your history. Scroll down or search it by lift name or date. While you type, the calendar steps aside so the results sit above the keyboard, and the search looks at every day, whichever day is selected. Clear the search and the calendar comes back where you left it.
+
+### How do I see what I did last time on this lift?
+Link: logging-a-workout.html#how-do-i-see-what-i-did-last-time-on-this-lift
+
+Tap **Previous lifts** on the lift (the clock-and-arrow button in its header, or **Prev** in the Dock layout). You can filter to **All**, **Work** or **1RM**, and copy a past day into this workout.
+
+### How do I repeat a whole workout?
+Link: logging-a-workout.html#how-do-i-repeat-a-whole-workout
+
+On Home, press and hold the workout and tap **Copy as new…**. Pick the date and tap **Create**. The new workout has the same lifts. **Copy set structure (as planned)** and **Include weights** are off until you turn them on. Notes and feelings start fresh. A meet is copied without the Competition mark, so tap that again if the new day is a meet.
+
+### Can I plan a workout ahead of time?
+Link: logging-a-workout.html#can-i-plan-a-workout-ahead-of-time
+
+Yes. On Home, press and hold a past workout and tap **Copy as new…**. Pick a later day and tap **Plan**. For today, turn on **Plan it**. From a photo of your sheet, hold **Start now** and choose **Plan for later**, then pick the day. Or select a later day on the calendar and tap **+**, or hold today's date and choose **Plan for later**. A plan's day shows a hollow dot on the calendar. A plan stays out of your history, the calendar's dots, Progress and Review until you start it. Open it from its day on the calendar to change lifts or loads. On the day, Home shows it with **Open** and **Start**. **Start** starts the workout now, and logging its first set starts it too. A plan lifted on another day is dated the day you lift it. A plan you didn't start stays on its day as **Planned · missed**: press and hold it to **Move to today** or **Delete**.
+
+### How do I reorder the lifts?
+Link: logging-a-workout.html#how-do-i-reorder-the-lifts
+
+Tap **⋯** on a lift (or press and hold its title) and choose **Reorder lifts**. Drag them into order. The sheet is titled **Reorder**. It shows up only when the workout has at least two lifts.
+
+### How do I delete a workout?
+Link: logging-a-workout.html#how-do-i-delete-a-workout
+
+On Home, press and hold the workout and tap **Delete**. Or open the workout, tap the tag at the top (**Session settings**), and tap **Delete workout**. It asks you to confirm. Every lift and set in that workout is removed.
+
+### How do I log a circuit?
+Link: logging-a-workout.html#how-do-i-log-a-circuit
+
+At the bottom of the workout, tap **Circuit**. The sheet is titled **Add circuit**. Pick the lifts and the rounds. Tap **Apply**. With a clock, **Apply & start the clock** under the preview applies and starts it in one tap. A workout read from a photo has the photo button at the top of the sheet, so you can read the plan while you build it. On the workout, **Finish round** checks off the round you are on. You can also check each lift yourself.
+
+### How do I record a circuit's time or rounds?
+Link: logging-a-workout.html#how-do-i-record-a-circuit-s-time-or-rounds
+
+The circuit shows its **Result** under the clock line.
+
+- **For time:** tap **Start** on the circuit and **Stop** when you finish; the time is the result. For a time cap, edit the circuit and set **Cap**. At the cap the clock stops itself, the result reads **Cap**, and you can type the reps you got done.
+- **AMRAP:** when the clock ends, type your rounds and the reps into the next round, and tap **Save score**. The numbers start from the rounds you ticked; change them if you lost count.
+- Tap the result to fix it. A circuit you ran off a wall clock shows **Add score** once you log a set in it. Clear the fields and save to remove it.
+
+The result never ticks or adds sets: your lifts keep only the sets you logged. On a For time circuit, starting the clock again replaces the result when you stop it. On an AMRAP, the new rounds replace it when you tap **Save score**.
+
+### How do I name a circuit and see my best for it?
+Link: logging-a-workout.html#how-do-i-name-a-circuit-and-see-my-best-for-it
+
+On the circuit sheet, type a name in **Circuit name**. It is optional. The circuit then shows its name where "Circuit" stood.
+
+- **Do one again:** on a new circuit, **Do one again** lists the circuits you have named, newest first. Tap one and the sheet fills in the lifts, reps, clock and cap from the last time you did it, and the list folds to its name; tap **Change** to pick another. Lifts you already picked for the circuit stay. Change what you like, then tap **Apply**. The lifts are added to the workout when you apply. The list shows the newest five; type a name to find an older one.
+- **Rx or Scaled:** tap the result (or **Add score**), tap **Rx** or **Scaled**, then **Save score**. Tap the chip again to take it off.
+- **Your best:** **Progress → Benchmarks → Circuits** lists each named circuit with its best result, the day, and the result it beat. Tap a row for every day you did it, and tap a day to open that workout. In a workout, the circuit's **⋯** (or a hold on its name) says whether it is in Benchmarks and opens its **Results**; a flag after the name marks one that counts.
+- **Rename:** open a circuit's row in **Circuits** and tap **Rename** beside its name, or choose **Rename…** from the circuit's **⋯** in a workout. Every day of that circuit takes the new name, and its results and Rx or Scaled stay. If the new name is one you already use for the same kind of result, the two lists become one (**Put together**), and **Undo** shows for a few seconds.
+
+Circuits share a row when their names match (capitals and extra spaces do not matter) and they are scored the same way. A For time circuit and an AMRAP with one name are two rows, and so are AMRAPs with a different clock length or a different number of repeats. Rx and Scaled days share a row; the chip shows which the best was. An Interval or no-timer circuit can carry a name, but it has no result, so it has no row: the sheet says so under the timer, with **Use For time**. Copying a workout keeps the name, not the result.
+
+### How do I plan reps like 21-15-9, a Tabata or see each round's time?
+Link: logging-a-workout.html#how-do-i-plan-reps-like-21-15-9-a-tabata-or-see-each-round-s-time
+
+On the circuit sheet, under a lift's **Reps** box, tap **21-15-9** or **10 → 1**, or tap **Ladder** to write its number once per round and change any of them. You can also type **21-15-9** in the box: one number per round, and the **– Next round** key above the number pad adds the dash. **Rounds** follows the ladder. A later lift offers **Copy** to take the first ladder, and **Same** goes back to one number. A lift set to Every round takes a ladder; a lift on First, Odd, Even or Last takes one number, and an AMRAP does not take a ladder. A shorter ladder repeats its last number.
+
+For a **Tabata**, set the kind to **AMRAP** and tap **Tabata**: 20 seconds of work, 10 seconds of rest, 8 times. It is scored like any AMRAP, rounds plus reps.
+
+On a **For time** circuit, the time of each round is caught while the clock runs, when you finish the round or tick its last lift. The result shows them as **Rounds 3:02 · 3:15 · 3:24**, here and in the workout's summary. Stop ends the round you are in at the result. Un-ticking a round's last lift removes its time, starting the clock again starts them over, and a result you correct by hand drops them.
+
+### Can I start a workout from a photo of my written plan?
+Link: logging-a-workout.html#can-i-start-a-workout-from-a-photo-of-my-written-plan
+
+Yes. Tap the camera on Home and take or pick a photo of the sheet. Text recognition runs on your iPhone; the picture is never sent to us. You review every line before it becomes a workout. This is a beta feature. To see what you did last time, tap the clock-and-arrow button (**Previous lifts**) on a lift, even before you pick its setup: it lists that lift on every bar, newest first, and **Use this setup** picks one. **Recent days** under the notes lists your workouts from the last three weeks. Tap **Start now** to start the workout. To record a sheet you already trained, or plan it for a later day, hold **Start now** and choose **Already done** or **Plan for later**, then pick the day; larger text sizes open the three choices with a tap. The lifts arrive as planned sets either way.
+
+### How do I log an injury?
+Link: logging-a-workout.html#how-do-i-log-an-injury
+
+Hold **+** on Home, or hold a date on the calendar, and choose **Injury**. Type what hurts (for example "Left shoulder"), pick the day it started, and save. Earlier injuries show as one-tap name chips so you don't retype them. It's a note in your journal: it doesn't change your workouts or hide any exercise.
+
+You don't have to say when an injury is over. **Still going** stays on until you end it, and nothing nags you. When you're ready, hold a date (or **+**) inside the injury and choose **End** with its name, or tap the injury's row and turn **Still going** off. Turning it back on reopens it if it flares up. In Year in Review, the Training card and Side by side show how many injuries touched the year and how many days you were injured (counted only for injuries you ended), and the Journal lists each one. Injuries are for your own record, not medical advice.
+
+### How do I mark a treatment day, a vacation, or a sick day?
+Link: logging-a-workout.html#how-do-i-mark-a-treatment-day-a-vacation-or-a-sick-day
+
+Hold **+** on Home, or hold a date on the calendar, and choose **Treatment**, **Vacation** or **Sick**. A future day offers those three only. You can train on the same day. Treatment can also come from calendars you pick, under **Data controls → Treatment calendars**.
+
+### How do I mark a meet?
+Link: logging-a-workout.html#how-do-i-mark-a-meet
+
+Open the workout and tap the tag at the top (**Session settings**). Under **Workout type**, tap **Competition**. A weigh-in row appears for the meet body weight.
+
+### Where is Review?
+Link: logging-a-workout.html#where-is-review
+
+On **Progress**, tap the calendar and clock icon at the top right. VoiceOver reads it as **Review**. The page is titled **Review**.
+
+## Exercises, setups and groups
+
+### What's the difference between an exercise and a setup?
+Link: exercises-setups-and-groups.html#what-s-the-difference-between-an-exercise-and-a-setup
+
+- An **exercise** is what the lift *is*: Box squat, 2" deficit box squat, Floor press, Sumo deadlift. A height, pin, board count or stance makes a different exercise, because you'd look up its max separately.
+- A **setup** is how the exercise is loaded that day: which bar, which bands or chains, and any extra load. "Box squat · Safety squat bar · #2 bands" is a setup.
+
+A test that settles most cases: **would you look up its max on its own next time?** If yes, it's an exercise. Assisted is part of the setup: a pull-up with help is the Pull-up exercise on an assisted setup, so your history stays in one place. On an assisted setup the number you type is the help you used, and less help is better.
+
+You log a setup. Progress can show your numbers by exercise or by the exact setup.
+
+### What are groups?
+Link: exercises-setups-and-groups.html#what-are-groups
+
+Groups are folders for browsing the library and filtering Progress, like "Squat" or "Bench". An exercise can be in more than one group. Groups don't change how anything is logged.
+
+### How do I add an exercise the library doesn't have?
+Link: exercises-setups-and-groups.html#how-do-i-add-an-exercise-the-library-doesn-t-have
+
+Open **Library**, then **Exercises**, and tap **+** (**Add exercise**). The page is titled **New Exercise**. Type the name and tap **Save**. A height, pin, board or stance that you would max on its own is its own exercise.
+
+### How do I add bands or chains to a lift?
+Link: exercises-setups-and-groups.html#how-do-i-add-bands-or-chains-to-a-lift
+
+Make a setup with them: **Library → Setups → +**, pick the exercise and bar, then add the bands or chains. You can also copy an existing setup (swipe **Copy**) and change only the bands. During a workout, tap **⋯** on the lift (or press and hold its title) and choose **Change bands / chains…**.
+
+### How do I switch the setup on a lift I've started?
+Link: exercises-setups-and-groups.html#how-do-i-switch-the-setup-on-a-lift-i-ve-started
+
+Tap **⋯** on the lift (or press and hold its title) and choose:
+
+- **Change setup…** picks a different saved setup. If sets are already logged, **Start a new lift** keeps them on this lift and puts the new setup underneath with the planned sets. **Rewrite this lift** moves every set onto the new setup. A lift in a circuit only offers rewrite.
+- **Edit setup…** changes this setup's name, its bar, and **Extra load** (ATP, Hanging, Releasers, Vest, or a name you type).
+
+Bands and chains stay on **Change bands / chains…**.
+
+### I added a bar to my gym. Where are its setups?
+Link: exercises-setups-and-groups.html#i-added-a-bar-to-my-gym-where-are-its-setups
+
+Adding a bar in **Library → Gym → Bars** creates setups for the main lifts that bar is used for. Other lifts get a setup the first time you log them on it.
+
+### Why can't I delete an exercise, bar or band?
+Link: exercises-setups-and-groups.html#why-can-t-i-delete-an-exercise-bar-or-band
+
+Anything a logged workout uses can't be deleted, so your history never loses its parts. You can rename it. One you've never logged can be deleted: in **Library**, swipe it left and tap **Delete**.
+
+### I changed a bar's weight (or a setup's bands). Does my old history change?
+Link: exercises-setups-and-groups.html#i-changed-a-bar-s-weight-or-a-setup-s-bands-does-my-old-history-change
+
+To change a bar, tap it in **Library → Gym → Bars**. When that would change numbers you've already logged, Save asks. **Keep logged totals** leaves every logged set as it is and only updates the bar. The other button moves every logged set on that bar by the difference. Cancel leaves the sheet open. A bar nothing has been logged on saves without asking.
+
+## Bands and chains
+
+### How does Powerlifter know how much my bands add?
+Link: bands-and-chains.html#how-does-powerlifter-know-how-much-my-bands-add
+
+You tell it, once. Bands pull differently on each lift, so each pair of bands has a **lockout** number for each lift (squat, bench, deadlift, rack pull, shoulder press). Enter them in **Library → Gym → Paired bands → Lockouts…**. Chains are entered by their weight.
+
+Powerlifter never guesses. If a lockout is blank, the setup shows **Not set** and nothing is added.
+
+### How do I measure my band tension?
+Link: bands-and-chains.html#how-do-i-measure-my-band-tension
+
+Bands pull differently for every setup, so measure yours at lockout and at the bottom, with a scale or a load cell, and enter what you get. Powerlifter never guesses.
+
+### What's the "bottom" number for bands?
+Link: bands-and-chains.html#what-s-the-bottom-number-for-bands
+
+The band tension at the bottom of the lift. It counts toward that day's volume. Set it with the **Top | Bottom** switch on the Lockouts page. A blank bottom counts as zero.
+
+### My bands are set up differently at another rack. How do I record that?
+Link: bands-and-chains.html#my-bands-are-set-up-differently-at-another-rack-how-do-i-record-that
+
+Use an **anchor**: a second column of lockout numbers for the same bands on the same lift, for example "Spotter arms" or a specific rack. A new lift starts on the anchor you used last time on that setup.
+
+### Do bands count in my 1RM?
+Link: bands-and-chains.html#do-bands-count-in-my-1rm
+
+No. Your 1RMs and records are the free weight on the bar. On **Progress → 1RM**, a chip lets the chart blend in a share of the band and chain tension; it starts at 50%.
+
+### Can I see my band tension as a percent of my max?
+Link: bands-and-chains.html#can-i-see-my-band-tension-as-a-percent-of-my-max
+
+Yes. When you add bands or chains to a setup, the screen shows the lockout total and what percent of that lift's 1RM it is (for example "70 lb · 14%"). The 1RM is your heaviest made single on that exercise in the last 12 months, bar and plates only.
+
+## Max-effort days and 1RMs
+
+### How do I build a max-effort ladder?
+Link: max-effort-days-and-1rms.html#how-do-i-build-a-max-effort-ladder
+
+In a workout, tap **1RM plan** on the lift (the flame button, once the lift has a set). Enter the target and Powerlifter plans the warm-ups and singles from the empty bar up (a deadlift starts with plates on the bar), with even jumps and the last two about 5% apart. You can edit any row before you apply it. Turn on **Lazy plating** on that screen to avoid plates under 5 lb (2.5 kg) a side where the rules allow. It's free. If you switch the lift between pounds and kilograms after applying a plan, Powerlifter offers to rebuild it on the new unit's plates, starting from a clean max you can change.
+
+### What are the suggested numbers in the 1RM planner?
+Link: max-effort-days-and-1rms.html#what-are-the-suggested-numbers-in-the-1rm-planner
+
+Estimates from your own past max-effort days: first the same exercise on other setups, then related lifts. A partial lift (like a rack pull) never feeds a full one. They're suggestions; you pick the target.
+
+### Where do I see my max-effort history?
+Link: max-effort-days-and-1rms.html#where-do-i-see-my-max-effort-history
+
+**Progress → 1RM** lists every max-effort day as a ladder, with a chart. A day counts when it has five or more singles that climb. One heavy single does not. It is still a PR when you tap Made, and your best squat, bench and deadlift are on **Progress → Benchmarks**. Rows with other than seven singles show **short** or **over**. You can star a plan that worked.
+
+### How do I load 40% of my 1RM quickly?
+Link: max-effort-days-and-1rms.html#how-do-i-load-40-of-my-1rm-quickly
+
+On the lift's next empty work set, tap **Fill** and pick a percent from 25 to 90, in 5% steps. The chip reads Fill on every row, and with no past loads the panel holds only the percent strip. The pick fills that set with that share of your max, rounded to your plates, and shows a line like "40% of 405 lb · Box squat" so you can see where it came from. To plan a whole template at one percent, like 8×8, use the **% 1RM** chip beside **Weight** on the **Set template** sheet. That is also the way in the Dock layout.
+
+After a 1RM single earlier in the same workout, add the same exercise again for drop sets and the panel starts from that day's single, on any setup, and says so. Tap **Use 1RM** to go back to your best.
+
+The max is your heaviest made single on that exercise in the last 12 months, bar and plates only. If the exercise has none, it uses the main competition lift (squat, bench or deadlift) and names it. The percents show only on barbell lifts that have a max to use. Bands and chains aren't counted.
+
+### Where are my all-time records and my total?
+Link: max-effort-days-and-1rms.html#where-are-my-all-time-records-and-my-total
+
+**Progress → Benchmarks.** The **Total** at the top shows your best squat, bench and deadlift and your total, with Gym and Meet side by side. The chip beside the heading ranks both columns by **Load**, **Wilks**, **DOTS** or **Relative strength** (load ÷ body weight). Wilks and DOTS need your sex from Apple Health; Relative strength doesn't. The range buttons above reach it too: **1Y** shows your bests from the last year, and **All** your all-time bests. Gym and Meet show the same details: **Load** shows the heaviest and its date, and the others add the score and your weight that day. That weight comes from the workout (a meet's weigh-in), else Apple Health that day, else your nearest weight in the 30 days before. With none near it, tap **Add weight** on a score view to save one with that workout; it doesn't go to Apple Health, and it shows on that day on Home. When a lift with no weight could beat your best, **N could beat this** lists them, so you can add only the weights that matter. Powerlifter never guesses a weight. Below it are the lifts you've chosen to track and your other tests (max reps, max hold, time).
+
+### Why didn't my heavy single show as a PR?
+Link: max-effort-days-and-1rms.html#why-didn-t-my-heavy-single-show-as-a-pr
+
+A PR is the most free weight you've ever made on that setup or exercise. Bands, chains and extra load don't count, and the first time you log a lift there's nothing to beat yet. On an assisted lift (an assisted pull-up, the inverse curl), less assistance is the PR. PRs are judged when you tap Made during a workout in progress. You can turn the celebration off in **Data controls → Training → Celebrate PRs**.
+
+## Timers
+
+### How do I start a timer?
+Link: timers.html#how-do-i-start-a-timer
+
+Tap the timer on Home's toolbar. Pick a face (**Clock**, **W/R** for work and rest, **Hold**, or **Marks**), set it, and start. To keep a timer with a lift, tap **Timer** on that lift, set it, and tap **Save to lift**; after that the lift's **▶** starts it.
+
+### How do I start an EMOM or an AMRAP?
+Link: timers.html#how-do-i-start-an-emom-or-an-amrap
+
+Tap the timer on Home's toolbar and pick **Clock**. The line under the faces says an EMOM is **1:00 × 10** and a 10-minute AMRAP is **10:00 × 1**. Set that and start.
+
+### Does the timer check off my sets?
+Link: timers.html#does-the-timer-check-off-my-sets
+
+The Clock and W/R faces check off a planned set each interval when they're attached to a lift. Hold logs each finished hold on a timed lift. Marks never touch your sets. The timer on Home checks nothing off.
+
+### Does the timer keep going when my phone is locked?
+Link: timers.html#does-the-timer-keep-going-when-my-phone-is-locked
+
+Yes. It runs on the clock, so it stays right if you lock the phone or switch apps, and it carries on even if iOS closes the app. On a locked phone you get a short notification at each change, unless an Apple Watch with Plus is buzzing for you.
+
+### Why is the timer silent?
+Link: timers.html#why-is-the-timer-silent
+
+Sound is off until you turn it on. On the timer's setup page, open **Haptics**, make sure **Haptics & cues** is on, then turn on **Sound with cues**. Beeps and voice follow your iPhone's silent switch unless you also turn on **Play on silent**. The Apple Watch only buzzes.
+
+### Can I control the timer with Siri?
+Link: timers.html#can-i-control-the-timer-with-siri
+
+Yes: start, pause, resume, skip, stop, and how much time is left.
+
+### What's on my lock screen during a workout?
+Link: timers.html#what-s-on-my-lock-screen-during-a-workout
+
+A Live Activity on the lock screen and Dynamic Island shows the next set, its plates, and the running timer. It's display only and free.
+
+## Powerlifter Plus
+
+### Why should I buy Plus?
+Link: powerlifter-plus.html#why-should-i-buy-plus
+
+Plus unlocks the extras listed below, and it's also how you support the app. Powerlifter is built independently by a lifter who uses it every training day. It took a great deal of work to make, and it has no ads, sells no data, and has no investors behind it. If it helps your training, Plus is what keeps it going and getting better.
+
+### Do I have to pay to log workouts?
+Link: powerlifter-plus.html#do-i-have-to-pay-to-log-workouts
+
+No. Logging, Progress (Sessions, 1RM, Benchmarks), Review, the 1RM planner, plan from photo, velocity meters and the Live Activity need no purchase. Plus is an optional unlock.
+
+### What does Plus unlock?
+Link: powerlifter-plus.html#what-does-plus-unlock
+
+- The Apple Watch app
+- The **Iron** and **Clipboard** looks
+- The **Dock** logger layout
+- The **Scoreboard** and **Pad** timer faces
+- The other Home Screen icons
+
+The Watch app comes with Plus. Turn the others on in **Appearance**, from the **KG** or **LB** menu. The question about changing the look names each control.
+
+### How do I buy or restore Plus?
+Link: powerlifter-plus.html#how-do-i-buy-or-restore-plus
+
+**Data controls → Powerlifter Plus**. To get Plus back on a new phone or after reinstalling, tap **Restore purchases** there while signed into the same Apple Account.
+
+### Can my family use my Plus?
+Link: powerlifter-plus.html#can-my-family-use-my-plus
+
+Yes. Family Sharing is on for all three plans.
+
+### How do I cancel?
+Link: powerlifter-plus.html#how-do-i-cancel
+
+Apple handles subscriptions. Cancel in **Settings → [your name] → Subscriptions** on your iPhone, or from **Data controls → Powerlifter Plus → Manage subscription** while a subscription is active. A subscription renews until you cancel it.
+
+### I unlocked Plus once but I still have a subscription.
+Link: powerlifter-plus.html#i-unlocked-plus-once-but-i-still-have-a-subscription
+
+Unlocking Plus once doesn't cancel a subscription; you cancel it through Apple. Powerlifter opens Apple's subscription page right after the purchase so you can. If a family organizer approves the purchase later, the page opens then, or the next time you open Data controls; until it's cancelled, Data controls shows **Cancel subscription** on the Powerlifter Plus row. If your subscription is shared with you through Family Sharing, the family member who pays for it cancels it, and Powerlifter doesn't ask you to. Plus stays on either way.
+
+### How do I get a refund?
+Link: powerlifter-plus.html#how-do-i-get-a-refund
+
+Refunds are handled by Apple, not by us. Use **reportaproblem.apple.com**, or the Report a Problem link on your App Store receipt.
+
+### What happens if my Plus ends?
+Link: powerlifter-plus.html#what-happens-if-my-plus-ends
+
+Nothing you logged is lost. The app goes back to the Standard look, the Classic logger, the Ring timer and the Bend icon, and remembers your choices. When Plus comes back, so do they.
+
+## Apple Watch
+
+### Does the Watch app work on its own?
+Link: apple-watch.html#does-the-watch-app-work-on-its-own
+
+No. It's a companion. Start the workout on your iPhone; then the Watch can run the floor: Made, Miss with a reason, rounds, and the timer. Your phone can stay in your bag. The Watch never changes weights or adds notes.
+
+### The Watch app just says to open Powerlifter on my iPhone.
+Link: apple-watch.html#the-watch-app-just-says-to-open-powerlifter-on-my-iphone
+
+That's expected when no workout or timer is running. It wakes up when you start today's workout or a timer on the phone. With **Open automatically** on (the default), it opens by itself.
+
+### How do I install the Watch app?
+Link: apple-watch.html#how-do-i-install-the-watch-app
+
+In the Watch app on your iPhone, scroll to **Available Apps** and tap **Install** next to Powerlifter. You need Plus to use it.
+
+### Can the Watch save my workout to Fitness and Health?
+Link: apple-watch.html#can-the-watch-save-my-workout-to-fitness-and-health
+
+Yes, if you turn on **Record in Fitness**. Your Watch then saves a Strength workout with heart rate and active energy, and asks how hard it felt (Easy to All Out) when you finish. It's off until you choose it. Turn it on or off in **Data controls → Apple Watch**.
+
+### Will Powerlifter turn on Do Not Disturb during a workout?
+Link: apple-watch.html#will-powerlifter-turn-on-do-not-disturb-during-a-workout
+
+No app can turn on a Focus by itself, but your iPhone can do it for you whenever Powerlifter is open:
+
+1. Open **Settings → Focus → Do Not Disturb** (or make a Focus just for lifting).
+2. Under **Set a Schedule**, tap **Add Schedule → App**, pick **Powerlifter**, and tap **Done**.
+3. Under **Allow Notifications → Apps**, add **Powerlifter**, so your rest timer still reaches you.
+
+The Focus turns on when you open Powerlifter and off when you switch to another app. It stays on while your phone is locked between sets.
+
+## Apple Health
+
+### What does Powerlifter read from Apple Health?
+Link: apple-health.html#what-does-powerlifter-read-from-apple-health
+
+Only with your permission:
+
+- **Body mass**, to suggest your body weight, to show a day's weight on Home and to chart your history on Progress. A suggested weight is saved only when you confirm it. The weights shown for past days and on the chart are read from Health each time, and Powerlifter doesn't keep them.
+- **Biological sex**, for DOTS and Wilks scores.
+- With **Record in Fitness** on, your Watch reads your heart rate during the workout to show it on the wrist.
+
+### What does Powerlifter write to Apple Health?
+Link: apple-health.html#what-does-powerlifter-write-to-apple-health
+
+Two things, and only if you allow them:
+
+- **A body weight you type.** **Weigh in** (from Home or **Body weight & Health**) or a meet weigh-in saves it to Health for that day. Save again that day and yours is replaced. **Remove this weigh-in** deletes it. A number that came from Health is never written back, and weights from your scale or other apps are never changed.
+- **Workouts.** With Record in Fitness on, a Strength workout with heart rate, active energy and your effort rating.
+
+### I said no to Health. How do I turn it on?
+Link: apple-health.html#i-said-no-to-health-how-do-i-turn-it-on
+
+iPhone apps can't change this themselves: iOS asks once, and after that only the Health app can. In the Health app, go to **Sharing → Apps → Powerlifter** and turn on what you want. Then tap **Update** in **Data controls → Body weight & Health**.
+
+**Data controls → Body weight & Health** shows whether weigh-ins are saved to Health (**Save weigh-ins to Health**: On, Off, or **Allow** when iOS hasn't asked yet). Its **Use Apple Health** switch stops Powerlifter reading or writing your weight in Health, without changing what iOS allows (Watch workouts keep their own setting); to take the access away too, use the Health app.
+
+### Does Powerlifter keep a body-weight history?
+Link: apple-health.html#does-powerlifter-keep-a-body-weight-history
+
+Apple Health keeps it. Powerlifter stores your current body weight and any weight you save on a workout (a meet weigh-in, or one you add to a lift on Progress), and reads the rest from Health. Tap a day on Home and that day's weight shows under the date, whether you typed it or a scale sent it to Health. Tap the weight to open that day's weigh-in. A new weight replaces that day's once Health lets Powerlifter save it. Without that, a day shows the weight saved with that day's workout, and a scale's weight stays as it is.
+
+For the whole history, open Progress, choose Benchmarks, and tap Body weight for a line chart over the range you pick. Touch and hold the chart, then slide, to read a day.
+
+Without Health access, you see only a weight saved on that day's workout. The Body weight row asks you to connect Apple Health until Powerlifter has asked once. After that, Health doesn't tell an app it said no, so a refusal looks the same as having no weights: the row reads No weights yet, and its page explains and offers Open Health.
+
+## iCloud, backups and your data
+
+### Is my training backed up?
+Link: icloud-backups-and-your-data.html#is-my-training-backed-up
+
+If your iPhone is signed into iCloud, Apple keeps a copy in your own private iCloud, automatically and at no cost. A new phone or a reinstall brings it back. We can't read it. **Data controls** shows whether iCloud is On, Offline, or needs you to sign in.
+
+### Does it sync between my devices?
+Link: icloud-backups-and-your-data.html#does-it-sync-between-my-devices
+
+Your training log syncs through iCloud to any iPhone signed into the same Apple Account. Settings like your unit, look and timer sounds stay on each phone.
+
+### How do I know sync is working?
+Link: icloud-backups-and-your-data.html#how-do-i-know-sync-is-working
+
+Open **Data controls**. Under **iCloud** it says **Last synced** with a time or a date.
+
+- **Not synced yet** means this install hasn't finished a sync.
+- **Couldn't sync. It will try again.** usually just means no connection right now. There's nothing to do.
+- **iCloud storage is full.** means changes on this iPhone aren't backing up. See the next answer.
+
+After a reinstall or on a new phone, your history can take a while to come down, and it arrives in batches. Until then, Home can show an empty log with **Getting your workouts from iCloud…**, and your library can show the same bar twice. Your workouts are safe in iCloud. Leave the doubles alone: they merge on their own once iCloud catches up.
+
+### What if my iCloud storage is full?
+Link: icloud-backups-and-your-data.html#what-if-my-icloud-storage-is-full
+
+Your log stays safe on your iPhone and you can keep training. But changes on this iPhone stop backing up until there's room. The app tells you: Home shows **iCloud storage is full. Changes on this iPhone aren't backing up.**, and Data controls says the same under **iCloud**. Free up space or add storage in **Settings → [your name] → iCloud**, and syncing picks up where it left off. Until then, an **Export backup** now and then is a good idea.
+
+### I signed out of iCloud and my log is empty.
+Link: icloud-backups-and-your-data.html#i-signed-out-of-icloud-and-my-log-is-empty
+
+When this iPhone signs out of iCloud, or into a different Apple Account, the workouts that synced with the old account can leave this iPhone. They aren't deleted: they're still in that account's iCloud. Home says so once, when it happens.
+
+To get them back, sign back into that Apple Account in **Settings → [your name]** and open Powerlifter. Your log comes back from iCloud, in batches, and it can take a while.
+
+A workout logged just before signing out may not have reached iCloud yet, and may not come back. Before you sign out, check **Last synced** in **Data controls**, or use **Export backup**.
+
+### I see the same workout twice.
+Link: icloud-backups-and-your-data.html#i-see-the-same-workout-twice
+
+That usually happens when a backup is imported on a phone that also syncs through iCloud, so the history arrives twice. On Home, press and hold the extra copy and tap **Delete**. The deletion syncs to your other devices. To avoid it, import a backup on one phone only, and let iCloud bring it to the rest.
+
+### Can I export my data?
+Link: icloud-backups-and-your-data.html#can-i-export-my-data
+
+Yes. **Data controls → Backup, import & export**:
+
+- **Export backup…** saves a full backup you can import again.
+- **Export history spreadsheet…** saves a CSV with one row per set.
+
+The file goes only where you choose to save or share it.
+
+### How do I restore a backup?
+Link: icloud-backups-and-your-data.html#how-do-i-restore-a-backup
+
+**Data controls → Backup, import & export → Import a Powerlifter file…** and pick a Powerlifter backup file. A day that already has a workout is skipped, so importing twice doesn't duplicate anything.
+
+### How do I delete my data?
+Link: icloud-backups-and-your-data.html#how-do-i-delete-my-data
+
+In **Data controls → Backup, import & export**:
+
+- **Delete all session data…** removes every workout, set, max-effort plan and sheet photo, on this phone and on your other devices through iCloud. Your library (exercises, bars, gym) stays.
+- **Factory reset…** also clears your library and puts the defaults back. Your Plus purchase and body weight are kept.
+
+Both untick your treatment calendars on this phone, so it won't bring those days back. Another device with them still ticked can.
+
+Neither can be undone, so export a backup first if you might want it. To remove the iCloud copy itself: **Settings → [your name] → iCloud → Manage Account Storage → Powerlifter**.
+
+### Do I need an account?
+Link: icloud-backups-and-your-data.html#do-i-need-an-account
+
+No. There's no Powerlifter account and no Powerlifter server. Your Apple Account handles iCloud and purchases.
+
+## Devices and availability
+
+### What do I need to run Powerlifter?
+Link: devices-and-availability.html#what-do-i-need-to-run-powerlifter
+
+An iPhone on iOS 26 or later. The Apple Watch app needs watchOS 26 or later on an Apple Watch Series 6, SE (2nd generation), Ultra or newer, and Powerlifter Plus.
+
+### Is there an iPad or Mac version?
+Link: devices-and-availability.html#is-there-an-ipad-or-mac-version
+
+There's no iPad or Mac version yet. An iPad version is planned, along with layouts made for the larger inner screen of iPhone Duo.
+
+### I can't find Powerlifter in the App Store in my country.
+Link: devices-and-availability.html#i-can-t-find-powerlifter-in-the-app-store-in-my-country
+
+Powerlifter isn't sold in the European Union for now. It is offered in every other App Store region. Search for "conjugate" or use a direct link, since another app has a similar name.
+
+## Privacy
+
+### What data do you collect?
+Link: privacy.html#what-data-do-you-collect
+
+None. The App Store label is **Data Not Collected**. There are no ads, analytics or tracking. Your log stays on your iPhone and in your private iCloud.
+
+### The app crashed or froze. How do I send a report?
+Link: privacy.html#the-app-crashed-or-froze-how-do-i-send-a-report
+
+iOS gives Powerlifter its crash and slowdown reports, and they stay on your iPhone. To send them, open **Data controls → Backup, import & export → Share diagnostics…** and email the file to support (address under Contact). The reports hold no workouts, and nothing is sent unless you send it.
+
+### Why does Powerlifter ask for my calendars, camera or Bluetooth?
+Link: privacy.html#why-does-powerlifter-ask-for-my-calendars-camera-or-bluetooth
+
+Each one is optional and only for one feature:
+
+- **Calendars:** to mark treatment days (physio, massage) from calendars you pick. It reads the date and title and never changes events.
+- **Camera and photos:** for plan from photo. Recognition runs on your iPhone.
+- **Bluetooth:** to read rep speeds from a supported velocity meter during a workout. Only after you tap the meter icon.
+
+### Is Powerlifter medical or coaching advice?
+Link: privacy.html#is-powerlifter-medical-or-coaching-advice
+
+No. It's a log, not a coach or a medical device. You're responsible for your own programming and safety. For training or injury questions, ask your coach or a doctor.

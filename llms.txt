@@ -1,0 +1,16 @@
+# Powerlifter Help
+
+> Help for Powerlifter, a training log for conjugate and Westside-style powerlifting. There are two apps, and each has its own answers. Use only the file for the app the person has: screen names and steps differ.
+
+## iPhone and Apple Watch
+
+- [Every answer, as plain text](https://powerlifterapp.github.io/ios/help.txt): each answer carries the path of its own page under https://powerlifterapp.github.io/ios/
+- [Help home](https://powerlifterapp.github.io/ios/)
+- [Privacy policy](https://powerlifterapp.github.io/privacy.html)
+- [Why Powerlifter](https://powerlifterapp.github.io/ios/why.txt): what the app is and what it leaves out
+
+## Android
+
+- [Every answer, as plain text](https://powerlifterapp.github.io/android/help.txt): each answer carries the path of its own page under https://powerlifterapp.github.io/android/
+- [Help home](https://powerlifterapp.github.io/android/)
+- [Privacy policy](https://powerlifterapp.github.io/privacy-android.html)

@@ -1,0 +1,94 @@
+# Why Powerlifter (iPhone)
+
+Log the bar, the bands, and every set in a tap or two, without losing a detail, and keep your eyes on the bar. With Plus, run the workout from your Apple Watch.
+
+Free to log, forever. Apple Watch and extra styles come with Powerlifter Plus.
+
+Get it: https://apps.apple.com/app/id6821981507
+This page: https://powerlifterapp.github.io/ios/why.html
+
+## The story
+
+I trained conjugate for five years and never had a log that could keep up while I was lifting. So I built one.
+
+Powerlifter is built on the knowledge and training methods of Squamish Barbell and Jesse Bifano.
+
+## Every detail, nothing lost
+
+- The bar, the bands, and the set are the record. Specialty bars, bands, and chains are part of the setup, with lockout written down properly.
+- Weight on the pins stays separate from the bar. Made and Miss, with a reason when you need one.
+- Planned sets and max-effort ramps, checked off as you go.
+- Bar speed on any set, typed or read from a supported Bluetooth velocity meter.
+
+## Fast, so you’re not staring at your phone
+
+- One tap marks a set made, and the next set is ready.
+- The plate loader shows what goes on the bar.
+- Start a workout from a photo of your written plan. Text recognition stays on your iPhone.
+- An on-the-clock timer for speed work and density.
+
+## From your wrist
+
+- Run the workout from your Apple Watch: Made, Miss, rounds, and the timer. Your phone can stay in your bag.
+- With Record in Fitness, your Apple Watch saves a Strength workout to Health, with heart rate, active energy, and how hard it felt.
+
+## Progress
+
+- Every new most-on-the-bar gets celebrated, for the exercise and for the exact setup. You can turn it off.
+- 1RM history of max-effort days, so you can scan what you did last time.
+- Sessions: max and volume by exercise or by the full setup.
+- A year in review of the training you logged.
+
+## See it move
+
+Three short videos, straight from the app.
+
+### The max
+
+Type the max. Get the ramp.
+
+### On the clock
+
+Every set, checked off.
+
+### Progress
+
+Every max day, one screen.
+
+## What it leaves out
+
+On purpose.
+
+### It’s a log, not a coach
+
+It records what you did, exactly. It doesn’t write your program. That’s your coach’s job, or yours.
+
+### No streaks, no badges
+
+The one thing it celebrates is a real PR: the most you’ve had on the bar, for the exercise and for the exact setup. You can turn that off.
+
+### It doesn’t teach the lifts
+
+No exercise videos and no form cues. It assumes you know what a box squat is, or train with someone who does.
+
+### No account, no feed
+
+Your training history stays on your iPhone. If you’re signed into iCloud, Apple keeps a private copy so a new phone can bring it back. We don’t collect it, and there’s no Powerlifter account.
+
+## Free to log, forever.
+
+Apple Watch and extra styles come with Powerlifter Plus.
+
+- Apple Watch companion
+- Iron and Clipboard themes
+- Dock logger, Scoreboard and Pad timers, and the other Home Screen icons
+
+Three months free, then a monthly or yearly subscription, or a one-time unlock. The price is shown in the app and varies by region.
+
+## Small print
+
+For iPhone on iOS 26 or later. Powerlifter isn’t sold in the European Union for now. Devices and availability (https://powerlifterapp.github.io/ios/devices-and-availability.html)
+
+Powerlifter is a logger, not a coach or medical device. Train smart; you’re responsible for your own programming and safety.
+
+Equipment and brand names, such as Rogue, are trademarks of their respective owners and are used only to describe compatible equipment. Powerlifter is not affiliated with or endorsed by them.
