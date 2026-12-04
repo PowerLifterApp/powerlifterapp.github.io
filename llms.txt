@@ -14,3 +14,4 @@
 - [Every answer, as plain text](https://powerlifterapp.github.io/android/help.txt): each answer carries the path of its own page under https://powerlifterapp.github.io/android/
 - [Help home](https://powerlifterapp.github.io/android/)
 - [Privacy policy](https://powerlifterapp.github.io/privacy-android.html)
+- [Why Powerlifter](https://powerlifterapp.github.io/android/why.txt): what the app is and what it leaves out
