@@ -13,7 +13,7 @@ Link: your-first-workout.html#your-first-workout-step-by-step
 1. Tap **+** on Home.
 2. In **Add Exercise**, search by name (Box squat, Bench press, Deadlift) and tap the lift.
 3. Type the weight on the bar and the reps.
-4. Tap the circle at the end of the row. That logs the set as made. Missed it? Tap its mark again. (With the Dock logger, tap **Made** or **Miss**.)
+4. Tap the circle (a box in Iron and Clipboard) at the end of the row. That logs the set as made. Missed it? Tap its mark again. (With the Dock logger, tap **Made** or **Miss**.)
 5. Add the next lift with **Exercise** at the bottom.
 6. Tap **Finish** at the top.
 7. The workout is on Home now, under the calendar. Tap it any time to read or change it.
@@ -78,7 +78,7 @@ For how-to answers, open **Help** from the gear at the top left and search.
 ### How do I switch between kilograms and pounds?
 Link: getting-started.html#how-do-i-switch-between-kilograms-and-pounds
 
-Tap the **gear** at the top left and choose **Change to pounds** or **Change to kilograms**. Everything is stored exactly, so switching never changes your numbers. A new install starts in pounds in the US and kilograms everywhere else.
+Tap the **gear** at the top left and choose **Change to pounds** or **Change to kilograms**. Everything is stored exactly, so switching never changes your numbers. A new install starts in pounds in the US and Canada and kilograms everywhere else; the first-run Body weight row has a kg / lb switch.
 
 ### Can one lift use kilograms while the rest of the app uses pounds?
 Link: getting-started.html#can-one-lift-use-kilograms-while-the-rest-of-the-app-uses-pounds
@@ -121,7 +121,7 @@ At the bottom of the workout, tap **Exercise** and pick the lift. It is added to
 ### How do I log a set?
 Link: logging-a-workout.html#how-do-i-log-a-set
 
-Type the weight and reps in the entry row, then tap the circle at the end of the row to log the set as made. A made set shows a check. Tap that check to open the set: **Made**, **Missed** or **Planned**. Under **Missed**, tap a reason, or on a set of several reps set how many you got (a partial). **Planned** unticks a set you logged too soon. Nothing changes until you choose. Press and hold the entry row's circle to log a miss and pick a reason. With the Dock logger (Plus), tap **Made** or **Miss** instead. Planned sets are checked off one at a time, top to bottom. Made, Miss and delete each offer **Undo** for a few seconds.
+Type the weight and reps in the entry row, then tap the circle (a box in Iron and Clipboard) at the end of the row to log the set as made. A made set shows a check. Tap that check to open the set: **Made**, **Missed** or **Planned**. Under **Missed**, tap a reason, or on a set of several reps set how many you got (a partial). **Planned** unticks a set you logged too soon. Nothing changes until you choose. Press and hold the entry row's circle or box to log a miss and pick a reason. With the Dock logger (Plus), tap **Made** or **Miss** instead. Planned sets are checked off one at a time, top to bottom. Made, Miss and delete each offer **Undo** for a few seconds.
 
 ### How do I change or delete a set?
 Link: logging-a-workout.html#how-do-i-change-or-delete-a-set
@@ -153,7 +153,7 @@ Link: logging-a-workout.html#what-does-the-plate-loader-show
 
 The plates that go on each side of the bar for the weight you're about to lift, drawn on the bar you picked.
 
-**Work back from the plates:** tap the bar to open **Load plates**. It starts from the plates drawn. Tap one of your plates to put a pair on (one plate on a landmine), or a plate on the bar to take that pair off. The total is bar plus plates, no bands or chains. **Use** puts it on the set the bar shows: the weight you typed, else the next planned set. Nothing is logged until you tap the circle, and the bar keeps showing the plates you loaded.
+**Work back from the plates:** tap the bar to open **Load plates**. It starts from the plates drawn. Tap one of your plates to put a pair on (one plate on a landmine), or a plate on the bar to take that pair off. The total is bar plus plates, no bands or chains. **Use** puts it on the set the bar shows: the weight you typed, else the next planned set. Nothing is logged until you tap the circle or box, and the bar keeps showing the plates you loaded.
 
 ### How do I record bar speed?
 Link: logging-a-workout.html#how-do-i-record-bar-speed
@@ -164,6 +164,8 @@ Bar speed is free and works with or without a meter.
 - **Every time you use a setup:** in **Library**, open the setup and set **Also log** to bar speed. Each new lift on that setup then has the m/s field.
 - **With a supported velocity meter:** turn the meter on, then tap the meter icon at the top of the workout (or **Add a bar-speed meter** on a set) and tap **Connect**. If a free meter is nearby, Powerlifter offers it once by itself. Rep speeds then fill in as you lift, and after the lift you can check them in **Bar speed**: whose reps they were, and drop a bad reading.
 - **On Apple Watch** (Plus): turn the crown to set the m/s on the set.
+
+**Too slow? The floor marks it.** Every rep of a working set is checked against a floor, 0.70 m/s unless you change it. A set with any rep slower than the floor gets a down arrow and an outline on its speed, and the line under the lift's name counts them (**Floor 0.70 · 1 of 4 sets under**). The set still counts as made: sets, reps, volume and records don't change. While the meter's rounds are still on the bar speed sheet, tap the speed to see which rep it was; afterwards the reps are in Progress, the day set by set. Change the default in **Data controls** → **Workout defaults** → **Default bar speed floor**, or turn it off. For one workout (week 1 of a wave at 0.90, say), open **Session** with the tag icon, or tap the floor line on the lift, and pick a number or **Off**. Progress draws the floor on the bar speed chart.
 
 The meter's own app and Powerlifter can't both be connected at once, so close the maker's app first. Logging never waits on a meter: if it won't connect, just type the speed. If the meter drops during the workout, Powerlifter says so and tries to reconnect to it for two minutes; type the speed meanwhile.
 
@@ -369,7 +371,7 @@ Yes. When you add bands or chains to a setup, the screen shows the lockout total
 ### How do I build a max-effort ladder?
 Link: max-effort-days-and-1rms.html#how-do-i-build-a-max-effort-ladder
 
-In a workout, tap **1RM plan** on the lift (the flame button, once the lift has a set). Enter the target and Powerlifter plans the warm-ups and singles from the empty bar up (a deadlift starts with plates on the bar), with even jumps and the last two about 5% apart. You can edit any row before you apply it. Turn on **Lazy plating** on that screen to avoid plates under 5 lb (2.5 kg) a side where the rules allow. It's free. If you switch the lift between pounds and kilograms after applying a plan, Powerlifter offers to rebuild it on the new unit's plates, starting from a clean max you can change.
+In a workout, tap **1RM plan** on the lift (the flame button, once the lift has a set). Enter the target and Powerlifter plans the warm-ups and singles from the empty bar up (or from bar and plates on a lift with **Plates on the empty bar** on, as a deadlift has it), with even jumps and the last two about 5% apart. You can edit any row before you apply it. Turn on **Lazy plating** on that screen to avoid plates under 5 lb (2.5 kg) a side where the rules allow. It's free. Set how many warm-ups, what each one is and how many singles in **Data controls → Workout defaults → 1RM plan**. If you switch the lift between pounds and kilograms after applying a plan, Powerlifter offers to rebuild it on the new unit's plates, starting from a clean max you can change.
 
 ### What are the suggested numbers in the 1RM planner?
 Link: max-effort-days-and-1rms.html#what-are-the-suggested-numbers-in-the-1rm-planner

@@ -202,6 +202,38 @@ Link: logging-a-workout.html#how-do-i-log-a-circuit
 
 At the bottom of the workout, tap **Add circuit**. Pick the lifts and the rounds. Tap **Apply**. With a clock, **Apply & start the clock** under the preview applies and starts it in one tap. A workout read from a photo has the photo button at the top of the sheet, so you can read the plan while you build it. On the workout, **Finish round** checks off the round you are on. You can also check each lift yourself.
 
+### How do I record a circuit's time or rounds?
+Link: logging-a-workout.html#how-do-i-record-a-circuit-s-time-or-rounds
+
+The circuit shows its **Result** under the clock line.
+
+- **For time:** tap **Start** on the circuit and **Stop** when you finish; the time is the result. For a time cap, edit the circuit and set **Cap**. At the cap the clock stops itself, the result reads **Cap**, and you can type the reps you got done.
+- **AMRAP:** when the clock ends, type your rounds and the reps into the next round, and tap **Save score**. The numbers start from the rounds you ticked; change them if you lost count.
+- Tap the result to fix it. A circuit you ran off a wall clock shows **Add score** once you log a set in it. Clear the fields and save to remove it.
+
+The result never ticks or adds sets: your lifts keep only the sets you logged. On a For time circuit, starting the clock again replaces the result when you stop it. On an AMRAP, the new rounds replace it when you tap **Save score**.
+
+### How do I name a circuit and see my best for it?
+Link: logging-a-workout.html#how-do-i-name-a-circuit-and-see-my-best-for-it
+
+On the circuit sheet, type a name in **Circuit name**. It is optional. The circuit then shows its name where "Circuit" stood.
+
+- **Do one again:** on a new circuit, **Do one again** lists the circuits you have named, newest first. Tap one and the sheet fills in the lifts, reps, clock and cap from the last time you did it, and the list folds to its name; tap **Change** to pick another. Lifts you already picked for the circuit stay. Change what you like, then tap **Apply**. The lifts are added to the workout when you apply. The list shows the newest five; type a name to find an older one.
+- **Rx or Scaled:** tap the result (or **Add score**), tap **Rx** or **Scaled**, then **Save score**. Tap the chip again to take it off.
+- **Your best:** **Progress → Benchmarks → Circuits** lists each named circuit with its best result, the day, and the result it beat. Tap a row for every day you did it, and tap a day to open that workout. In a workout, the circuit's **⋯** (or a hold on its name) says whether it is in Benchmarks and opens its **Results**; a flag after the name marks one that counts.
+- **Rename:** open a circuit's row in **Circuits** and tap **Rename** beside its name, or choose **Rename…** from the circuit's **⋯** in a workout. Every day of that circuit takes the new name, and its results and Rx or Scaled stay. If the new name is one you already use for the same kind of result, the two lists become one (**Put together**), and **Undo** shows for a few seconds.
+
+Circuits share a row when their names match (capitals and extra spaces do not matter) and they are scored the same way. A For time circuit and an AMRAP with one name are two rows, and so are AMRAPs with a different clock length or a different number of repeats. Rx and Scaled days share a row; the chip shows which the best was. An Interval or no-timer circuit can carry a name, but it has no result, so it has no row: the sheet says so under the timer, with **Use For time**. Copying a workout keeps the name, not the result.
+
+### How do I plan reps like 21-15-9, a Tabata or see each round's time?
+Link: logging-a-workout.html#how-do-i-plan-reps-like-21-15-9-a-tabata-or-see-each-round-s-time
+
+On the circuit sheet, under a lift's **Reps** box, tap **21-15-9** or **10 → 1**, or tap **Ladder** to write its number once per round and change any of them. You can also type **21-15-9** in the box: one number per round, and the **– Next round** button under the box adds the dash. **Rounds** follows the ladder. A later lift offers **Copy** to take the first ladder, and **Same** goes back to one number. A lift set to Every round takes a ladder; a lift on First, Odd, Even or Last takes one number, and an AMRAP does not take a ladder. A shorter ladder repeats its last number.
+
+For a **Tabata**, set the kind to **AMRAP** and tap **Tabata**: 20 seconds of work, 10 seconds of rest, 8 times. It is scored like any AMRAP, rounds plus reps.
+
+On a **For time** circuit, the time of each round is caught while the clock runs, when you finish the round or tick its last lift. The result shows them as **Rounds 3:02 · 3:15 · 3:24**, here and in the workout's summary. Stop ends the round you are in at the result. Un-ticking a round's last lift removes its time, starting the clock again starts them over, and a result you correct by hand drops them.
+
 ### Can I start a workout from a photo of my written plan?
 Link: logging-a-workout.html#can-i-start-a-workout-from-a-photo-of-my-written-plan
 
@@ -366,7 +398,7 @@ The Clock and W/R faces check off a planned set each interval when they're attac
 ### Does the timer keep going when my phone is locked?
 Link: timers.html#does-the-timer-keep-going-when-my-phone-is-locked
 
-The timer runs on the clock, so its time stays right if you lock the phone or switch apps. On a locked phone you get a short notification at each change, if you've allowed notifications. Turn on **Alarms & reminders** for Powerlifter in Android's settings so those notifications arrive on time. If Android closes the app, the timer ends, so keep Powerlifter open while you train.
+The timer runs on the clock, so its time stays right if you lock the phone or switch apps. On a locked phone you get a short notification at each change, if you've allowed notifications. Turn on **Alarms & reminders** for Powerlifter in Android's settings so those notifications arrive on time. If Android closes the app, the timer carries on: open Powerlifter again within about two hours and it picks the timer back up and checks off the sets that ran meanwhile. Restarting your phone drops the notifications still to come, but the timer itself still comes back.
 
 ## Powerlifter Plus
 
