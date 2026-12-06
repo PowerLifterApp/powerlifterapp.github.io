@@ -437,7 +437,7 @@ Yes: start, pause, resume, skip, stop, and how much time is left.
 ### What's on my lock screen during a workout?
 Link: timers.html#what-s-on-my-lock-screen-during-a-workout
 
-A Live Activity on the lock screen and Dynamic Island shows the next set, its plates, and the running timer. It's display only and free.
+A Live Activity on the lock screen and Dynamic Island shows the next set, its plates, and the running timer. When no timer is on it, you can log the set right there: Made or Miss, then peppers or Undo. It's free.
 
 ## Powerlifter Plus
 
