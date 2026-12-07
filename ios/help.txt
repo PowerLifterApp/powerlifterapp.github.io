@@ -371,7 +371,17 @@ Yes. When you add bands or chains to a setup, the screen shows the lockout total
 ### How do I build a max-effort ladder?
 Link: max-effort-days-and-1rms.html#how-do-i-build-a-max-effort-ladder
 
-In a workout, tap **1RM plan** on the lift (the flame button, once the lift has a set). Enter the target and Powerlifter plans the warm-ups and singles from the empty bar up (or from bar and plates on a lift with **Plates on the empty bar** on, as a deadlift has it), with even jumps and the last two about 5% apart. You can edit any row before you apply it. Turn on **Lazy plating** on that screen to avoid plates under 5 lb (2.5 kg) a side where the rules allow. It's free. Set how many warm-ups, what each one is and how many singles in **Data controls → Workout defaults → 1RM plan**. If you switch the lift between pounds and kilograms after applying a plan, Powerlifter offers to rebuild it on the new unit's plates, starting from a clean max you can change.
+In a workout, tap **1RM plan** on the lift (the flame button, once the lift has a set). Enter the target and Powerlifter plans the warm-ups and singles from the empty bar up (or from bar and plates on a lift with **Plates on the empty bar** on, as a deadlift has it), with even jumps and the last two about 5% apart. You can edit any row before you apply it. Turn on **Lazy plating** on that screen to avoid plates under 5 lb (2.5 kg) a side where the rules allow. It's free. You can change the warm-ups and the number of singles in **Data controls → Workout defaults → 1RM plan**. If you switch the lift between pounds and kilograms after applying a plan, Powerlifter offers to rebuild it on the new unit's plates, starting from a clean max you can change.
+
+### Can I change the warm-ups and singles in a 1RM plan?
+Link: max-effort-days-and-1rms.html#can-i-change-the-warm-ups-and-singles-in-a-1rm-plan
+
+Yes. Open **Data controls → Workout defaults → 1RM plan**. It's free.
+
+- **Warm-ups:** from 1 to 6, each with its reps (1 to 10). The first is always the empty bar. Each one after it is the empty bar or 1 to 4 jumps under your first single, and a warm-up is never lighter than the one before it. On a lift with **Plates on the empty bar** on, as a deadlift has it, the empty bar means the bar with plates on it.
+- **Working singles:** from 5 to 9. Progress marks a 1RM day **short** or **over** against this number, so changing it changes the marks on past days too.
+
+The **Example** shows the plan it makes as you change it. **Reset to standard** puts back 4 warm-ups (empty bar × 5, then 1 jump under the first single × 5, × 3, × 3) and 7 singles. The setting is for every lift and every 1RM plan you build from then on; a plan you've already applied keeps its sets.
 
 ### What are the suggested numbers in the 1RM planner?
 Link: max-effort-days-and-1rms.html#what-are-the-suggested-numbers-in-the-1rm-planner
