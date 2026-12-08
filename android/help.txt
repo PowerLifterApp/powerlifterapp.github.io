@@ -13,7 +13,7 @@ Link: your-first-workout.html#your-first-workout-step-by-step
 1. Tap **+** on Home.
 2. In **Add Exercise**, search by name (Box squat, Bench press, Deadlift) and tap the lift.
 3. Type the weight on the bar and the reps.
-4. Tap the circle (○) near the end of the row. That logs the set as made. Missed it? Tap the ✗ beside the circle instead.
+4. Tap the circle (○, a box in Iron and Clipboard) near the end of the row. That logs the set as made. Missed it? Tap the ✗ beside the circle instead.
 5. Add the next lift with **Add Exercise** at the bottom.
 6. Tap **Finish** at the top.
 7. The workout is on Home now, under the calendar. Tap it any time to read or change it.
@@ -112,7 +112,7 @@ At the bottom of the workout, tap **Add Exercise** and pick the lift. It is adde
 ### How do I log a set?
 Link: logging-a-workout.html#how-do-i-log-a-set
 
-Type the weight and reps in the entry row, then tap the circle (○) near the end of the row to log the set as made. Tap the ✗ beside it to log a miss instead. A made set shows a check. Tap that check to open the set: **Made**, **Missed** or **Planned**. Under **Missed**, tap a reason, or on a set of several reps set how many you got (a partial). **Planned** unticks a set you logged too soon. Nothing changes until you choose. With the Dock logger, tap **Made** or **Miss** instead. Planned sets are checked off one at a time, top to bottom. Made, Miss and delete each offer **Undo** for a few seconds.
+Type the weight and reps in the entry row, then tap the circle (○, a box in Iron and Clipboard) near the end of the row to log the set as made. Tap the ✗ beside it to log a miss instead. A made set shows a check. Tap that check to open the set: **Made**, **Missed** or **Planned**. Under **Missed**, tap a reason, or on a set of several reps set how many you got (a partial). **Planned** unticks a set you logged too soon. Nothing changes until you choose. With the Dock logger, tap **Made** or **Miss** instead. Planned sets are checked off one at a time, top to bottom. Made, Miss and delete each offer **Undo** for a few seconds.
 
 ### How do I change or delete a set?
 Link: logging-a-workout.html#how-do-i-change-or-delete-a-set
@@ -140,7 +140,7 @@ Link: logging-a-workout.html#what-does-the-plate-loader-show
 
 The plates that go on each side of the bar for the weight you're about to lift, drawn on the bar you picked.
 
-**Work back from the plates:** tap the bar to open **Load plates**. It starts from the plates drawn. Tap one of your plates to put a pair on (one plate on a landmine), or a plate on the bar to take that pair off. The total is bar plus plates, no bands or chains. **Use** puts it on the set the bar shows: the weight you typed, else the next planned set. Nothing is logged until you tap the circle, and the bar keeps showing the plates you loaded.
+**Work back from the plates:** tap the bar to open **Load plates**. It starts from the plates drawn. Tap one of your plates to put a pair on (one plate on a landmine), or a plate on the bar to take that pair off. The total is bar plus plates, no bands or chains. **Use** puts it on the set the bar shows: the weight you typed, else the next planned set. Nothing is logged until you tap the circle or box, and the bar keeps showing the plates you loaded.
 
 ### How do I record bar speed?
 Link: logging-a-workout.html#how-do-i-record-bar-speed
