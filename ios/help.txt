@@ -258,6 +258,30 @@ Link: logging-a-workout.html#can-i-start-a-workout-from-a-photo-of-my-written-pl
 
 Yes. Tap the camera on Home and take or pick a photo of the sheet. Text recognition runs on your iPhone; the picture is never sent to us. You review every line before it becomes a workout. This is a beta feature. To see what you did last time, tap the clock-and-arrow button (**Previous lifts**) on a lift, even before you pick its setup: it lists that lift on every bar, newest first, and **Use this setup** picks one. **Recent days** under the notes lists your workouts from the last three weeks. Tap **Start now** to start the workout. To record a sheet you already trained, or plan it for a later day, hold **Start now** and choose **Already done** or **Plan for later**, then pick the day; larger text sizes open the three choices with a tap. The lifts arrive as planned sets either way.
 
+### What can plan from photo read, and how do I get a good read?
+Link: logging-a-workout.html#what-can-plan-from-photo-read-and-how-do-i-get-a-good-read
+
+**What it reads.** A typed training sheet, on a gym TV, a laptop or tablet screen, or paper. Each column is one workout: titled (ALPHA, SQB101, Workout 1, Day 2 – Upper) or not. A column of sentences is read as training notes. Each line is one lift with its sets after it, such as `Box squat: 5x3`, `Bench press: 8-8-8`, `Speed deadlift: 8x2 OT 1min` or `Floor press: 1RM`. It also reads:
+
+- **OR** on a row of its own between two lifts: you choose which one to do.
+- Numbered warm-ups before the first lift (`1. Hip side shift: 2x20/s`).
+- Circuits that open with `3 rounds of:`, `For time:`, `AMRAP 12` or `EMOM for 8 min`, as a header over their lifts or on one line (`AMRAP 12: 10 burpees, 15 wall balls`), and rep ladders such as `21-15-9`.
+- A bar or bands in the line (`Specialty bar`, `25% bands`): they narrow the setup search, and you pick the setup.
+- A compare line under a lift (`compare to Sept. 14th`): it stays as a note on that lift.
+
+**What you get.** One workout per column, and you pick the one you're doing. Each line becomes a lift with its sets and reps planned, in the sheet's order, with prep, warm-ups, circuits and notes. A lift that matches exactly one setup in your library is filled in. Anything else waits on **Choose** for you to pick or create the setup. Nothing is saved until you tap **Start now** (or choose **Already done** or **Plan for later**), and no set is marked made until you mark it. **Show photo** at the top keeps the sheet beside the list while you check it.
+
+**What it can't read.** Handwriting and whiteboards often read poorly. Tiny, blurred or striped text (a TV filmed up close shows stripes) can stop the read with **This photo is hard to read**: move closer and take it again. It never makes up a lift or a setup.
+
+**For a good read:**
+
+- Fill the frame with the columns you need. Leave out other windows and the edges of the screen.
+- Hold the phone square to the screen or page, not at an angle.
+- Keep glare off the text. If a TV shows stripes in the camera, step back a little.
+- Check every line before you start. The read is good, not perfect.
+
+The photo is read twice on your iPhone, at two sizes, and each line keeps the clearer of the two readings. Nothing leaves the phone.
+
 ### How do I log an injury?
 Link: logging-a-workout.html#how-do-i-log-an-injury
 
