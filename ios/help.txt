@@ -99,7 +99,7 @@ Yes, with an AI assistant doing the conversion. There's no direct import from ot
 2. Tap **Copy prompt**, then paste it into ChatGPT, Claude or Gemini along with your file.
 3. Save what it returns as a `.json` file, then import it with **Import a Powerlifter file…**.
 
-Check a few sessions after importing. Importing the same file again skips the days it already added, but days you logged by hand in Powerlifter are not skipped, so import old history before you start logging, or into days you haven't used. The assistant may ask you a question first (a unit, a date format); answer it rather than let it guess.
+Check a few sessions after importing. Importing the same file again adds nothing. A day that already has a workout is skipped, a day you logged in Powerlifter too, and the import says how many days it skipped, so import old history before you start logging. The assistant may ask you a question first (a unit, a date format); answer it rather than let it guess.
 
 ## Logging a workout
 
