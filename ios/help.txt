@@ -546,7 +546,9 @@ In the Watch app on your iPhone, scroll to **Available Apps** and tap **Install*
 ### Can the Watch save my workout to Fitness and Health?
 Link: apple-watch.html#can-the-watch-save-my-workout-to-fitness-and-health
 
-Yes, if you turn on **Record in Fitness**. Your Watch then saves a Strength workout with heart rate and active energy, and asks how hard it felt (Easy to All Out) when you finish. It's off until you choose it. Turn it on or off in **Data controls → Apple Watch**.
+Yes, if you turn on **Record in Fitness**. Your Watch then saves the workout with heart rate and active energy, and asks how hard it felt (Easy to All Out) when you finish. It's off until you choose it. Turn it on or off in **Data controls → Apple Watch**.
+
+It's saved as the kind its workout type is set to: High Intensity Interval Training for Conditioning, Traditional Strength Training for the rest. **Record in Fitness as**, on the same page, changes that. To change it for one workout, use **Record in Fitness as** in **Session**, in the first 3 minutes and before a set is made or missed.
 
 ### Will Powerlifter turn on Do Not Disturb during a workout?
 Link: apple-watch.html#will-powerlifter-turn-on-do-not-disturb-during-a-workout
@@ -576,7 +578,7 @@ Link: apple-health.html#what-does-powerlifter-write-to-apple-health
 Two things, and only if you allow them:
 
 - **A body weight you type.** **Weigh in** (from Home or **Body weight & Health**) or a meet weigh-in saves it to Health for that day. Save again that day and yours is replaced. **Remove this weigh-in** deletes it. A number that came from Health is never written back, and weights from your scale or other apps are never changed.
-- **Workouts.** With Record in Fitness on, a Strength workout with heart rate, active energy and your effort rating.
+- **Workouts.** With Record in Fitness on, the workout with its kind, heart rate, active energy and your effort rating.
 
 ### I said no to Health. How do I turn it on?
 Link: apple-health.html#i-said-no-to-health-how-do-i-turn-it-on

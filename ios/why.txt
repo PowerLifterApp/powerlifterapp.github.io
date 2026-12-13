@@ -30,7 +30,7 @@ Powerlifter is built on the knowledge and training methods of Squamish Barbell a
 ## From your wrist
 
 - Run the workout from your Apple Watch: Made, Miss, rounds, and the timer. Your phone can stay in your bag.
-- With Record in Fitness, your Apple Watch saves a Strength workout to Health, with heart rate, active energy, and how hard it felt.
+- With Record in Fitness, your Apple Watch saves the workout to Health, with heart rate, active energy, and how hard it felt.
 
 ## Progress
 
