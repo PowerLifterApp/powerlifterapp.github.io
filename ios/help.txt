@@ -253,6 +253,17 @@ For a **Tabata**, set the kind to **AMRAP** and tap **Tabata**: 20 seconds of wo
 
 On a **For time** circuit, the time of each round is caught while the clock runs, when you finish the round or tick its last lift. The result shows them as **Rounds 3:02 · 3:15 · 3:24**, here and in the workout's summary. Stop ends the round you are in at the result. Un-ticking a round's last lift removes its time, starting the clock again starts them over, and a result you correct by hand drops them.
 
+### How do I plan lifts that take turns, like an EMOM with a different lift each minute?
+Link: logging-a-workout.html#how-do-i-plan-lifts-that-take-turns-like-an-emom-with-a-different-lift-each-minute
+
+On the circuit sheet, set the timer to **Interval** and turn on **Lifts take turns**, under **Rounds**. Each lift shows a number: 1 goes first, 2 goes next, and after the last one it starts again. Use **Move up** and **Move down** in a lift's **⋯** to change the order.
+
+- **Rest:** tap **Add rest** for an interval with no lift. It can stand anywhere in the order, more than once.
+- **Rounds** counts every interval, rest too. Four lifts and 16 rounds is four turns each.
+- While the clock runs, the circuit says in large type whose turn it is, or **Rest**, and who is next.
+
+Turn the switch off and every lift goes back to every round. A lift that takes turns has one number for its reps, not a ladder. If another iPhone or iPad of yours runs an older version, it asks you to update once you use three turns or more.
+
 ### Can I start a workout from a photo of my written plan?
 Link: logging-a-workout.html#can-i-start-a-workout-from-a-photo-of-my-written-plan
 
@@ -265,7 +276,7 @@ Link: logging-a-workout.html#what-can-plan-from-photo-read-and-how-do-i-get-a-go
 
 - **OR** on a row of its own between two lifts: you choose which one to do.
 - Numbered warm-ups before the first lift (`1. Hip side shift: 2x20/s`).
-- Circuits that open with `3 rounds of:`, `For time:`, `AMRAP 12` or `EMOM for 8 min`, as a header over their lifts or on one line (`AMRAP 12: 10 burpees, 15 wall balls`), and rep ladders such as `21-15-9`.
+- Circuits that open with `3 rounds of:`, `For time:`, `AMRAP 12` or `EMOM for 8 min`, as a header over their lifts or on one line (`AMRAP 12: 10 burpees, 15 wall balls`), and rep ladders such as `21-15-9`. In an EMOM, `*minute 1`, `*minute 2` after the lifts makes them take turns, and a line such as `1min. rest` is a rest.
 - A bar or bands in the line (`Specialty bar`, `25% bands`): they narrow the setup search, and you pick the setup.
 - A compare line under a lift (`compare to Sept. 14th`): it stays as a note on that lift.
 
