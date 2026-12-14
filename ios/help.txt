@@ -228,10 +228,11 @@ The circuit shows its **Result** under the clock line.
 
 - **For time:** tap **Start** on the circuit and **Stop** when you finish; the time is the result. For a time cap, edit the circuit and set **Cap**. At the cap the clock stops itself, the result reads **Cap**, and you can type the reps you got done.
 - **AMRAP:** when the clock ends, type your rounds and the reps into the next round, and tap **Save score**. The numbers start from the rounds you ticked; change them if you lost count.
-- **On the Apple Watch (Plus):** when an AMRAP clock ends, or a For time circuit reaches its cap, the Watch asks for the score too. Turn the crown, tap the other number to change it, and tap **Save**. **Skip** leaves it for the iPhone.
+- **Interval:** the result is your total reps. When the clock ends on a circuit with a name, the total is filled in from the sets you made; change it if you did more or fewer, and tap **Save score**. Without a name, tap **Add score**. Lifts you do for time, distance or calories add no reps.
+- **On the Apple Watch (Plus):** when an AMRAP or a named Interval clock ends, or a For time circuit reaches its cap, the Watch asks for the score too. Turn the crown, tap the other number to change it, and tap **Save**. **Skip** leaves it for the iPhone.
 - Tap the result to fix it. A circuit you ran off a wall clock shows **Add score** once you log a set in it. Clear the fields and save to remove it.
 
-The result never ticks or adds sets: your lifts keep only the sets you logged. On a For time circuit, starting the clock again replaces the result when you stop it. On an AMRAP, the new rounds replace it when you tap **Save score**.
+The result never ticks or adds sets: your lifts keep only the sets you logged. On a For time circuit, starting the clock again replaces the result when you stop it. On an AMRAP or an Interval circuit, the new score replaces it when you tap **Save score**.
 
 ### How do I name a circuit and see my best for it?
 Link: logging-a-workout.html#how-do-i-name-a-circuit-and-see-my-best-for-it
@@ -243,7 +244,7 @@ On the circuit sheet, type a name in **Circuit name**. It is optional. The circu
 - **Your best:** **Progress → Benchmarks → Circuits** lists each named circuit with its best result, the day, and the result it beat. Tap a row for every day you did it, and tap a day to open that workout. In a workout, the circuit's **⋯** (or a hold on its name) says whether it is in Benchmarks and opens its **Results**; a flag after the name marks one that counts.
 - **Rename:** open a circuit's row in **Circuits** and tap **Rename** beside its name, or choose **Rename…** from the circuit's **⋯** in a workout. Every day of that circuit takes the new name, and its results and Rx or Scaled stay. If the new name is one you already use for the same kind of result, the two lists become one (**Put together**), and **Undo** shows for a few seconds.
 
-Circuits share a row when their names match (capitals and extra spaces do not matter) and they are scored the same way. A For time circuit and an AMRAP with one name are two rows, and so are AMRAPs with a different clock length or a different number of repeats. Rx and Scaled days share a row; the chip shows which the best was. An Interval or no-timer circuit can carry a name, but it has no result, so it has no row: the sheet says so under the timer, with **Use For time**. Copying a workout keeps the name, not the result.
+Circuits share a row when their names match (capitals and extra spaces do not matter) and they are scored the same way. A For time circuit and an AMRAP with one name are two rows, and so are AMRAPs with a different clock length or a different number of repeats. Rx and Scaled days share a row; the chip shows which the best was. Interval circuits share a row when the beep and the number of rounds match too. A circuit with no timer can carry a name, but it has no result, so it has no row: the sheet says so under the timer, with **Use For time**. Copying a workout keeps the name, not the result.
 
 ### How do I plan reps like 21-15-9, a Tabata or see each round's time?
 Link: logging-a-workout.html#how-do-i-plan-reps-like-21-15-9-a-tabata-or-see-each-round-s-time
