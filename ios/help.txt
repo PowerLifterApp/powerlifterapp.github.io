@@ -342,7 +342,7 @@ Open **Library**, then **Exercises**, and tap **+** (**Add exercise**). The page
 ### How do I add bands or chains to a lift?
 Link: exercises-setups-and-groups.html#how-do-i-add-bands-or-chains-to-a-lift
 
-Make a setup with them: **Library → Setups → +**, pick the exercise and bar, then add the bands or chains. You can also copy an existing setup (swipe **Copy**) and change only the bands. During a workout, tap **⋯** on the lift (or press and hold its title) and choose **Change bands / chains…**.
+Make a setup with them: **Library → Setups → +**, pick the exercise and bar, then add the bands or chains. You can also copy an existing setup (swipe **Copy**) and change only the bands. During a workout, tap **⋯** on the lift (or press and hold its title) and choose **Change bands / chains…**. To pick them by percent of your max, use **Build a max**: the **1RM plan** button on the lift, or the first row of **Add Exercise**.
 
 ### How do I switch the setup on a lift I've started?
 Link: exercises-setups-and-groups.html#how-do-i-switch-the-setup-on-a-lift-i-ve-started
@@ -401,14 +401,21 @@ No. Your 1RMs and records are the free weight on the bar. On **Progress → 1RM*
 ### Can I see my band tension as a percent of my max?
 Link: bands-and-chains.html#can-i-see-my-band-tension-as-a-percent-of-my-max
 
-Yes. When you add bands or chains to a setup, the screen shows the lockout total and what percent of that lift's 1RM it is (for example "70 lb · 14%"). The 1RM is your heaviest made single on that exercise in the last 12 months, bar and plates only.
+Yes. When you add bands or chains to a setup, the screen shows the lockout total and what percent of that lift's 1RM it is (for example "70 lb · 14%"). The 1RM is your heaviest made single on that exercise in the last 12 months, bar and plates only. On **Build a max** you can start from a percent instead: tap one and it shows the chains and bands that come closest.
+
+### My programme says 25% chain. How much is that?
+Link: bands-and-chains.html#my-programme-says-25-chain-how-much-is-that
+
+Open **Build a max** and tap the percent under **Bands & chains**. It is a percent of your 1RM, your heaviest made single on that exercise in the last 12 months, bar and plates only. Powerlifter shows what that comes to (for example "25% of 1RM 400 lb = 100 lb"), then the **Closest chains** and the **Closest bands** for it, each with **Use**. A band with no lockout number for that lift is left out, and the screen names it. **Use** puts that kind on alone. To mix bands and chain, tap **Choose by hand**.
+
+You can open **Build a max** from the **1RM plan** button on a lift or from the first row of **Add Exercise**. On a lift, its bands and chains can change there until you log a set on it. The lockout it shows is what the lift carries once you tap **Apply** or **Add**. Under your target it also reads what the target feels like: the bar weight plus half the lockout.
 
 ## Max-effort days and 1RMs
 
 ### How do I build a max-effort ladder?
 Link: max-effort-days-and-1rms.html#how-do-i-build-a-max-effort-ladder
 
-In a workout, tap **1RM plan** on the lift (the flame button, once the lift has a set). Enter the target and Powerlifter plans the warm-ups and singles from the empty bar up (or from bar and plates on a lift with **Plates on the empty bar** on, as a deadlift has it), with even jumps and the last two about 5% apart. You can edit any row before you apply it. Turn on **Lazy plating** on that screen to avoid plates under 5 lb (2.5 kg) a side where the rules allow. It's free. You can change the warm-ups and the number of singles in **Data controls → Workout defaults → 1RM plan**. If you switch the lift between pounds and kilograms after applying a plan, Powerlifter offers to rebuild it on the new unit's plates, starting from a clean max you can change.
+In a workout, tap **1RM plan** on the lift (the flame button, once the lift has a set). Enter the target and Powerlifter plans the warm-ups and singles from the empty bar up (or from bar and plates on a lift with **Plates on the empty bar** on, as a deadlift has it), with even jumps and the last two about 5% apart. You can edit any row before you apply it. Turn on **Lazy plating** on that screen to avoid plates under 5 lb (2.5 kg) a side where the rules allow. It's free. You can change the warm-ups and the number of singles in **Data controls → Workout defaults → 1RM plan**. The screen is called **Build a max**. Until you log a set on the lift, its **Bands & chains** can put bands or chains on the lift by percent of your max. If you switch the lift between pounds and kilograms after applying a plan, Powerlifter offers to rebuild it on the new unit's plates, starting from a clean max you can change.
 
 ### Can I change the warm-ups and singles in a 1RM plan?
 Link: max-effort-days-and-1rms.html#can-i-change-the-warm-ups-and-singles-in-a-1rm-plan
