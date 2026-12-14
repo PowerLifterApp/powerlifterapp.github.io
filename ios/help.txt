@@ -228,6 +228,7 @@ The circuit shows its **Result** under the clock line.
 
 - **For time:** tap **Start** on the circuit and **Stop** when you finish; the time is the result. For a time cap, edit the circuit and set **Cap**. At the cap the clock stops itself, the result reads **Cap**, and you can type the reps you got done.
 - **AMRAP:** when the clock ends, type your rounds and the reps into the next round, and tap **Save score**. The numbers start from the rounds you ticked; change them if you lost count.
+- **On the Apple Watch (Plus):** when an AMRAP clock ends, or a For time circuit reaches its cap, the Watch asks for the score too. Turn the crown, tap the other number to change it, and tap **Save**. **Skip** leaves it for the iPhone.
 - Tap the result to fix it. A circuit you ran off a wall clock shows **Add score** once you log a set in it. Clear the fields and save to remove it.
 
 The result never ticks or adds sets: your lifts keep only the sets you logged. On a For time circuit, starting the clock again replaces the result when you stop it. On an AMRAP, the new rounds replace it when you tap **Save score**.
@@ -247,7 +248,7 @@ Circuits share a row when their names match (capitals and extra spaces do not ma
 ### How do I plan reps like 21-15-9, a Tabata or see each round's time?
 Link: logging-a-workout.html#how-do-i-plan-reps-like-21-15-9-a-tabata-or-see-each-round-s-time
 
-On the circuit sheet, under a lift's **Reps** box, tap **21-15-9** or **10 → 1**, or tap **Ladder** to write its number once per round and change any of them. You can also type **21-15-9** in the box: one number per round, and the **– Next round** key above the number pad adds the dash. **Rounds** follows the ladder. A later lift offers **Copy** to take the first ladder, and **Same** goes back to one number. A lift set to Every round takes a ladder; a lift on First, Odd, Even or Last takes one number, and an AMRAP does not take a ladder. A shorter ladder repeats its last number.
+On the circuit sheet, tap a lift's reps number and its chips show under the lift. Tap **21-15-9** or **10 → 1**, or tap **Ladder** to write its number once per round and change any of them. You can also type **21-15-9** in the box: one number per round, and the **– Next round** key above the number pad adds the dash. **Rounds** follows the ladder. A later lift offers **Copy** to take the first ladder, and **Same** goes back to one number. A lift set to Every round takes a ladder; a lift on First, Odd, Even or Last takes one number, and an AMRAP does not take a ladder. A shorter ladder repeats its last number. The lift's **⋯** menu sets the rule under **Rounds** (a rule other than Every round shows after the lift's name) and offers the same ladder choices under **Reps**.
 
 For a **Tabata**, set the kind to **AMRAP** and tap **Tabata**: 20 seconds of work, 10 seconds of rest, 8 times. It is scored like any AMRAP, rounds plus reps.
 
