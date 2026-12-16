@@ -102,6 +102,9 @@ Link: logging-a-workout.html#how-do-i-start-a-workout
 
 Tap **+** on Home. The logger opens on a new workout dated now. To log a past day, select that day on the calendar first, then tap **+**.
 
+Trained without the app today? Hold **+** and choose **Already done** under Workout. It records the workout without starting anything: nothing goes to Health Connect or your watch. It's dated now; change the time under **Session → Date**.
+Photographed the sheet after training? On the photo screen, hold **Start now** and choose **Already done**, then pick the day (today or earlier). The sheet's lifts arrive as planned sets: nothing is marked made until you mark it.
+
 If your coach writes the plan on paper or a whiteboard, tap the **camera** on Home instead and take a photo of it. Powerlifter reads the sheet and fills in the workout for you to check (see the question about starting a workout from a photo).
 
 ### How do I add another lift to this workout?
@@ -153,6 +156,8 @@ Bar speed is free and works with or without a meter.
 - **Checking the rounds:** the speed on each set is the average of your round. A set that shows **6 reps?** is waiting: tap it, or the **Bar speed** bar at the bottom, to choose your place in the round or chuck a round that is not yours. Finish asks about any round still waiting.
 - **Android's permission:** the first time you tap the meter icon, Android asks to find **Nearby devices**. Powerlifter never reads where you are. Without the permission, you can still type the speed.
 
+**Too slow? The floor marks it.** Every rep of a working set is checked against a floor, 0.70 m/s unless you change it. A set with any rep slower than the floor gets a down arrow and an outline on its speed, and the line under the lift's name counts them (**Floor 0.70 · 1 of 4 sets under**). The set still counts as made: sets, reps, volume and records don't change. Afterwards the reps are in Progress, the day set by set. Change the default in **Data controls** → **Workout defaults** → **Default bar speed floor**, or turn it off. For one workout (week 1 of a wave at 0.90, say), open **Session**, or tap the floor line on the lift, and pick a number or **Off**. Progress draws the floor on the bar speed chart.
+
 The meter's own app and Powerlifter can't both be connected at once, so close the maker's app first. Logging never waits on a meter: if it won't connect, just type the speed. If the meter drops during the workout, Powerlifter says so and tries to reconnect to it for two minutes; type the speed meanwhile.
 
 ### How do I log a bodyweight lift like pull-ups?
@@ -190,7 +195,7 @@ On Home, press and hold the workout and tap **Copy as new…**. Pick the date an
 ### Can I plan a workout ahead of time?
 Link: logging-a-workout.html#can-i-plan-a-workout-ahead-of-time
 
-Yes. On Home, press and hold a past workout and tap **Copy as new…**. Pick a later day and tap **Plan**. For today, turn on **Plan it**. From a photo of your sheet, tap **Plan for…** under **Options** instead of **Start workout**, and pick the day. Or select a later day on the calendar and tap **+**, or hold today's date and choose **Plan for later**. A plan's day shows a hollow dot on the calendar. A plan stays out of your history, the calendar's dots, Progress and Review until you start it. Open it from its day on the calendar to change lifts or loads. On the day, Home shows it with **Open** and **Start**. **Start** starts the workout now, and logging its first set starts it too. A plan lifted on another day is dated the day you lift it. A plan you didn't start stays on its day as **Planned · missed**: press and hold it to **Move to today** or **Delete**.
+Yes. On Home, press and hold a past workout and tap **Copy as new…**. Pick a later day and tap **Plan**. For today, turn on **Plan it**. From a photo of your sheet, hold **Start now** and choose **Plan for later**, then pick the day. Or select a later day on the calendar and tap **+**, or hold today's date and choose **Plan for later**. A plan's day shows a hollow dot on the calendar. A plan stays out of your history, the calendar's dots, Progress and Review until you start it. Open it from its day on the calendar to change lifts or loads. On the day, Home shows it with **Open** and **Start**. **Start** starts the workout now, and logging its first set starts it too. A plan lifted on another day is dated the day you lift it. A plan you didn't start stays on its day as **Planned · missed**: press and hold it to **Move to today** or **Delete**.
 
 ### How do I delete a workout?
 Link: logging-a-workout.html#how-do-i-delete-a-workout
@@ -209,9 +214,10 @@ The circuit shows its **Result** under the clock line.
 
 - **For time:** tap **Start** on the circuit and **Stop** when you finish; the time is the result. For a time cap, edit the circuit and set **Cap**. At the cap the clock stops itself, the result reads **Cap**, and you can type the reps you got done.
 - **AMRAP:** when the clock ends, type your rounds and the reps into the next round, and tap **Save score**. The numbers start from the rounds you ticked; change them if you lost count.
+- **Interval:** the result is your total reps. When the clock ends on a circuit with a name, the total is filled in from the sets you made; change it if you did more or fewer, and tap **Save score**. Without a name, tap **Add score**. Lifts you do for time, distance or calories add no reps.
 - Tap the result to fix it. A circuit you ran off a wall clock shows **Add score** once you log a set in it. Clear the fields and save to remove it.
 
-The result never ticks or adds sets: your lifts keep only the sets you logged. On a For time circuit, starting the clock again replaces the result when you stop it. On an AMRAP, the new rounds replace it when you tap **Save score**.
+The result never ticks or adds sets: your lifts keep only the sets you logged. On a For time circuit, starting the clock again replaces the result when you stop it. On an AMRAP or an Interval circuit, the new score replaces it when you tap **Save score**.
 
 ### How do I name a circuit and see my best for it?
 Link: logging-a-workout.html#how-do-i-name-a-circuit-and-see-my-best-for-it
@@ -223,21 +229,32 @@ On the circuit sheet, type a name in **Circuit name**. It is optional. The circu
 - **Your best:** **Progress → Benchmarks → Circuits** lists each named circuit with its best result, the day, and the result it beat. Tap a row for every day you did it, and tap a day to open that workout. In a workout, the circuit's **⋯** (or a hold on its name) says whether it is in Benchmarks and opens its **Results**; a flag after the name marks one that counts.
 - **Rename:** open a circuit's row in **Circuits** and tap **Rename** beside its name, or choose **Rename…** from the circuit's **⋯** in a workout. Every day of that circuit takes the new name, and its results and Rx or Scaled stay. If the new name is one you already use for the same kind of result, the two lists become one (**Put together**), and **Undo** shows for a few seconds.
 
-Circuits share a row when their names match (capitals and extra spaces do not matter) and they are scored the same way. A For time circuit and an AMRAP with one name are two rows, and so are AMRAPs with a different clock length or a different number of repeats. Rx and Scaled days share a row; the chip shows which the best was. An Interval or no-timer circuit can carry a name, but it has no result, so it has no row: the sheet says so under the timer, with **Use For time**. Copying a workout keeps the name, not the result.
+Circuits share a row when their names match (capitals and extra spaces do not matter) and they are scored the same way. A For time circuit and an AMRAP with one name are two rows, and so are AMRAPs with a different clock length or a different number of repeats. Rx and Scaled days share a row; the chip shows which the best was. Interval circuits share a row when the beep and the number of rounds match too. A circuit with no timer can carry a name, but it has no result, so it has no row: the sheet says so under the timer, with **Use For time**. Copying a workout keeps the name, not the result.
 
 ### How do I plan reps like 21-15-9, a Tabata or see each round's time?
 Link: logging-a-workout.html#how-do-i-plan-reps-like-21-15-9-a-tabata-or-see-each-round-s-time
 
-On the circuit sheet, under a lift's **Reps** box, tap **21-15-9** or **10 → 1**, or tap **Ladder** to write its number once per round and change any of them. You can also type **21-15-9** in the box: one number per round, and the **– Next round** button under the box adds the dash. **Rounds** follows the ladder. A later lift offers **Copy** to take the first ladder, and **Same** goes back to one number. A lift set to Every round takes a ladder; a lift on First, Odd, Even or Last takes one number, and an AMRAP does not take a ladder. A shorter ladder repeats its last number.
+On the circuit sheet, tap a lift's reps number and its chips show under the lift. Tap **21-15-9** or **10 → 1**, or tap **Ladder** to write its number once per round and change any of them. You can also type **21-15-9** in the box: one number per round, and the **– Next round** button under the box adds the dash. **Rounds** follows the ladder. A later lift offers **Copy** to take the first ladder, and **Same** goes back to one number. A lift set to Every round takes a ladder; a lift on First, Odd, Even or Last takes one number, and an AMRAP does not take a ladder. A shorter ladder repeats its last number. The lift's **⋯** menu sets the rule under **Rounds** (a rule other than Every round shows after the lift's name) and offers the same ladder choices under **Reps**.
 
 For a **Tabata**, set the kind to **AMRAP** and tap **Tabata**: 20 seconds of work, 10 seconds of rest, 8 times. It is scored like any AMRAP, rounds plus reps.
 
 On a **For time** circuit, the time of each round is caught while the clock runs, when you finish the round or tick its last lift. The result shows them as **Rounds 3:02 · 3:15 · 3:24**, here and in the workout's summary. Stop ends the round you are in at the result. Un-ticking a round's last lift removes its time, starting the clock again starts them over, and a result you correct by hand drops them.
 
+### How do I plan lifts that take turns, like an EMOM with a different lift each minute?
+Link: logging-a-workout.html#how-do-i-plan-lifts-that-take-turns-like-an-emom-with-a-different-lift-each-minute
+
+On the circuit sheet, set the timer to **Interval** and turn on **Lifts take turns**, under **Rounds**. Each lift shows a number: 1 goes first, 2 goes next, and after the last one it starts again. Use **Move up** and **Move down** in a lift's **⋯** to change the order.
+
+- **Rest:** tap **Add rest** for an interval with no lift. It can stand anywhere in the order, more than once.
+- **Rounds** counts every interval, rest too. Four lifts and 16 rounds is four turns each.
+- While the clock runs, the banner says in large type whose turn it is, or **Rest**, and who is **Next**. The timer shows **Rest** in a rest minute.
+
+Turn the switch off and every lift goes back to every round. A lift that takes turns has one number for its reps, not a ladder. A backup that holds three turns or more restores only on a version of Powerlifter that knows turns.
+
 ### Can I start a workout from a photo of my written plan?
 Link: logging-a-workout.html#can-i-start-a-workout-from-a-photo-of-my-written-plan
 
-Yes. Tap the camera on Home and take or pick a photo of the sheet. Text recognition runs on your phone; the picture is never sent to us. You review every line before it becomes a workout. This is a beta feature. To see what you did last time, tap the clock-and-arrow button (**Previous lifts**) on a lift, even before you pick its setup: it lists that lift on every bar, newest first, and **Use this setup** picks one. **Recent days** under the notes lists your workouts from the last three weeks.
+Yes. Tap the camera on Home and take or pick a photo of the sheet. Text recognition runs on your phone; the picture is never sent to us. You review every line before it becomes a workout. This is a beta feature. To see what you did last time, tap the clock-and-arrow button (**Previous lifts**) on a lift, even before you pick its setup: it lists that lift on every bar, newest first, and **Use this setup** picks one. **Recent days** under the notes lists your workouts from the last three weeks. Tap **Start now** to start the workout. To record a sheet you already trained, or plan it for a later day, hold **Start now** and choose **Already done** or **Plan for later**, then pick the day. The lifts arrive as planned sets either way.
 
 ### How do I log an injury?
 Link: logging-a-workout.html#how-do-i-log-an-injury
@@ -345,14 +362,31 @@ No. Your 1RMs and records are the free weight on the bar. On **Progress → 1RM*
 ### Can I see my band tension as a percent of my max?
 Link: bands-and-chains.html#can-i-see-my-band-tension-as-a-percent-of-my-max
 
-Yes. When you add bands or chains to a setup, the screen shows the lockout total and what percent of that lift's 1RM it is (for example "70 lb · 14%"). The 1RM is your heaviest made single on that exercise in the last 12 months, bar and plates only.
+Yes. When you add bands or chains to a setup, the screen shows the lockout total and what percent of that lift's 1RM it is (for example "70 lb · 14%"). The 1RM is your heaviest made single on that exercise in the last 12 months, bar and plates only. On **Build a max** you can start from a percent instead: tap one and it shows the chains and bands that come closest.
+
+### My programme says 25% chain. How much is that?
+Link: bands-and-chains.html#my-programme-says-25-chain-how-much-is-that
+
+Open **Build a max** and tap the percent under **Bands & chains**. It is a percent of your 1RM, your heaviest made single on that exercise in the last 12 months, bar and plates only. Powerlifter shows what that comes to (for example "25% of 1RM 400 lb = 100 lb"), then the **Closest chains** and the **Closest bands** for it, each with **Use**. A band with no lockout number for that lift is left out, and the screen names it. **Use** puts that kind on alone. To mix bands and chain, tap **Choose by hand**.
+
+You can open **Build a max** from the **1RM plan** button on a lift or from the first row of **Add Exercise**. On a lift, its bands and chains can change there until you log a set on it. The lockout it shows is what the lift carries once you tap **Apply** or **Add**. Under your target it also reads what the target feels like: the bar weight plus half the lockout.
 
 ## Max-effort days and 1RMs
 
 ### How do I build a max-effort ladder?
 Link: max-effort-days-and-1rms.html#how-do-i-build-a-max-effort-ladder
 
-In a workout, tap **1RM plan** on the lift. Enter the target and Powerlifter plans the warm-ups and singles from the empty bar up (a deadlift starts with plates on the bar), with even jumps and the last two about 5% apart. You can edit any row before you apply it. Turn on **Lazy plating** on that screen to avoid plates under 5 lb (2.5 kg) a side where the rules allow. If you switch the lift between pounds and kilograms after applying a plan, Powerlifter offers to rebuild it on the new unit's plates, starting from a clean max you can change.
+In a workout, tap **1RM plan** on the lift. Enter the target and Powerlifter plans the warm-ups and singles from the empty bar up (or from bar and plates on a lift with **Plates on the empty bar** on, as a deadlift has it), with even jumps and the last two about 5% apart. You can edit any row before you apply it. Turn on **Lazy plating** on that screen to avoid plates under 5 lb (2.5 kg) a side where the rules allow. It's free. You can change the warm-ups and the number of singles in **Data controls → Workout defaults → 1RM plan**. The screen is called **Build a max**. Until you log a set on the lift, its **Bands & chains** can put bands or chains on the lift by percent of your max. If you switch the lift between pounds and kilograms after applying a plan, Powerlifter offers to rebuild it on the new unit's plates, starting from a clean max you can change.
+
+### Can I change the warm-ups and singles in a 1RM plan?
+Link: max-effort-days-and-1rms.html#can-i-change-the-warm-ups-and-singles-in-a-1rm-plan
+
+Yes. Open **Data controls → Workout defaults → 1RM plan**. It's free.
+
+- **Warm-ups:** from 1 to 6, each with its reps (1 to 10). The first is always the empty bar. Each one after it is the empty bar or 1 to 4 jumps under your first single, and a warm-up is never lighter than the one before it. On a lift with **Plates on the empty bar** on, as a deadlift has it, the empty bar means the bar with plates on it.
+- **Working singles:** from 5 to 9. Progress marks a 1RM day **short** or **over** against this number, so changing it changes the marks on past days too.
+
+The **Example** shows the plan it makes as you change it. **Reset to standard** puts back 4 warm-ups (empty bar × 5, then 1 jump under the first single × 5, × 3, × 3) and 7 singles. The setting is for every lift and every 1RM plan you build from then on; a plan you've already applied keeps its sets.
 
 ### What are the suggested numbers in the 1RM planner?
 Link: max-effort-days-and-1rms.html#what-are-the-suggested-numbers-in-the-1rm-planner
@@ -463,7 +497,9 @@ On your phone, open **Data controls** and the watch row. When a watch is paired 
 ### Can the watch save my workout to Health Connect?
 Link: your-watch.html#can-the-watch-save-my-workout-to-health-connect
 
-Yes, if you turn on **Record in Health Connect**. Your watch then saves a Strength workout with heart rate to Health Connect, and asks how hard it felt (Easy to All Out) when you finish. It's off until you choose it. Turn it on or off in **Data controls**, on the watch page.
+Yes, if you turn on **Record in Health Connect**. Your watch then saves the workout with heart rate to Health Connect. It's off until you choose it. Turn it on or off in **Data controls**, on the watch page.
+
+It's saved as the kind its workout type is set to: High-intensity interval training for Conditioning, Strength training for the rest. **Record in Health Connect as**, on the same page, changes that: Strength training, Weightlifting, High-intensity interval training, Boot camp or Other workout. To change it for one workout, use **Record in Health Connect as** in **Session**, in the first 3 minutes and before a set is made or missed.
 
 ### Will Powerlifter turn on Do Not Disturb during a workout?
 Link: your-watch.html#will-powerlifter-turn-on-do-not-disturb-during-a-workout
