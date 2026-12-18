@@ -730,7 +730,7 @@ Link: privacy.html#why-does-powerlifter-ask-for-my-calendars-camera-or-bluetooth
 Each one is optional and only for one feature:
 
 - **Calendars:** to mark treatment days (physio, massage) from calendars you pick. It reads the date and title and never changes events.
-- **Camera and photos:** for plan from photo. Recognition runs on your iPhone.
+- **Camera and photos:** for plan from photo, and to record a lift under Experiments. Both run on your iPhone.
 - **Bluetooth:** to read rep speeds from a supported velocity meter during a workout. Only after you tap the meter icon.
 
 ### Is Powerlifter medical or coaching advice?
