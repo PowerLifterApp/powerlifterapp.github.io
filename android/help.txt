@@ -371,6 +371,11 @@ Open **Build a max** and tap the percent under **Bands & chains**. It is a perce
 
 You can open **Build a max** from the **1RM plan** button on a lift or from the first row of **Add Exercise**. On a lift, its bands and chains can change there until you log a set on it. The lockout it shows is what the lift carries once you tap **Apply** or **Add**. Under your target it also reads what the target feels like: the bar weight plus half the lockout.
 
+### How do I tell Powerlifter how many chains or bands I own?
+Link: bands-and-chains.html#how-do-i-tell-powerlifter-how-many-chains-or-bands-i-own
+
+On a chain's or band's page in **Library → Gym**, **Pairs you own** says how many pairs you have. **Build a max** and the **Bands & chains** sheet then never offer more than that. **Not set** offers up to five. A lift that already holds more keeps its number.
+
 ## Max-effort days and 1RMs
 
 ### How do I build a max-effort ladder?
