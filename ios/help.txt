@@ -668,7 +668,7 @@ Link: icloud-backups-and-your-data.html#can-i-export-my-data
 
 Yes. **Data controls → Backup, import & export**:
 
-- **Export backup…** saves a full backup you can import again.
+- **Export backup…** saves a full backup you can import again. Plan photos are left out unless you turn on **Include plan photos**; they make the file bigger.
 - **Export history spreadsheet…** saves a CSV with one row per set.
 
 The file goes only where you choose to save or share it.
@@ -687,6 +687,8 @@ In **Data controls → Backup, import & export**:
 - **Factory reset…** also clears your library and puts the defaults back. Your Plus purchase and body weight are kept.
 
 Both untick your treatment calendars on this phone, so it won't bring those days back. Another device with them still ticked can.
+
+If the page says **Still waiting on iCloud**, nothing was deleted. Your workouts may not all be on this phone yet, and any that came in after a delete would stay. Try again later.
 
 Neither can be undone, so export a backup first if you might want it. To remove the iCloud copy itself: **Settings → [your name] → iCloud → Manage Account Storage → Powerlifter**.
 
