@@ -93,7 +93,7 @@ Yes, with an AI assistant doing the conversion. There's no direct import from ot
 2. Tap **Copy prompt**, then paste it into ChatGPT, Claude or Gemini along with your file.
 3. Save what it returns as a `.json` file, then import it with **Import a Powerlifter file…**.
 
-Check a few sessions after importing. Importing the same file again adds nothing. A day that already has a workout is skipped, a day you logged in Powerlifter too, and the import says how many days it skipped, so import old history before you start logging. The assistant may ask you a question first (a unit, a date format); answer it rather than let it guess.
+Check a few sessions after importing. Importing the same file again adds nothing. A day that already has a workout is skipped, even one you logged in Powerlifter, and the import says how many days it skipped. So import old history before you start logging. The assistant may ask you a question first (a unit, a date format); answer it rather than let it guess.
 
 ## Logging a workout
 
@@ -134,9 +134,11 @@ Type the **bar plus plates**: the free weight. Bands and chains are part of the 
 ### How do I log a specialty bar with bands?
 Link: logging-a-workout.html#how-do-i-log-a-specialty-bar-with-bands
 
-Add the bar in **Library → Gym → Bars**. Adding a bar makes setups for the main lifts that bar is used for. Another lift gets a setup the first time you log it on that bar.
+Add the bar in **Library → Gym → Bars**.
 
-Start the workout and tap **Add Exercise**, or **Add Exercise** at the bottom of a workout you already opened. Pick the lift on that bar, such as box squat on the safety squat bar. If the bands are not already part of the setup, tap ⋯ on the lift and choose **Change bands / chains…**. Type the **bar plus plates**. Powerlifter adds the band tension.
+Adding a bar makes setups for the main lifts that bar is used for. Another lift gets a setup the first time you log it on that bar.
+
+Start the workout and tap **Add Exercise** at the bottom. Pick the lift on that bar, such as box squat on the safety squat bar. If the bands are not already part of the setup, tap ⋯ on the lift and choose **Change bands / chains…**. Type the **bar plus plates**. Powerlifter adds the band tension.
 
 ### What does the plate loader show?
 Link: logging-a-workout.html#what-does-the-plate-loader-show
@@ -153,7 +155,7 @@ Bar speed is free and works with or without a meter.
 - **For one lift today:** tap **⋯** on the lift and choose **Log bar speed today**. Each set gets an **m/s** field. Type the speed from your meter or your coach. Only that lift changes. Bar speed is for a lift on a bar: a bodyweight, timed or distance lift doesn't offer it.
 - **Every time you use a setup:** in **Library**, open the setup and set **Also log** to bar speed. Each new lift on that setup then has the m/s field.
 - **With a supported velocity meter:** turn the meter on, then tap the meter icon at the top of the workout (or **Add a bar-speed meter** on a set) and tap **Connect**. If a free meter is nearby, Powerlifter offers it once by itself. Rep speeds then fill in as you lift, and after the lift you can check them in **Bar speed**: whose reps they were, and drop a bad reading.
-- **Checking the rounds:** the speed on each set is the average of your round. A set that shows **6 reps?** is waiting: tap it, or the **Bar speed** bar at the bottom, to choose your place in the round or chuck a round that is not yours. Finish asks about any round still waiting.
+- **Checking the rounds:** the speed on each set is the average of your round. A set that shows **6 reps?** is waiting: tap it, or the **Bar speed** bar at the bottom, to choose your place in the round or drop a round that isn't yours. Finish asks about any round still waiting.
 - **Android's permission:** the first time you tap the meter icon, Android asks to find **Nearby devices**. Powerlifter never reads where you are. Without the permission, you can still type the speed.
 
 **Too slow? The floor marks it.** Every rep of a working set is checked against a floor, 0.70 m/s unless you change it. A set with any rep slower than the floor gets a down arrow and an outline on its speed, and the line under the lift's name counts them (**Floor 0.70 · 1 of 4 sets under**). The set still counts as made: sets, reps, volume and records don't change. Afterwards the reps are in Progress, the day set by set. Change the default in **Data controls** → **Workout defaults** → **Default bar speed floor**, or turn it off. For one workout (week 1 of a wave at 0.90, say), open **Session**, or tap the floor line on the lift, and pick a number or **Off**. Progress draws the floor on the bar speed chart.
@@ -364,8 +366,8 @@ Link: bands-and-chains.html#can-i-see-my-band-tension-as-a-percent-of-my-max
 
 Yes. When you add bands or chains to a setup, the screen shows the lockout total and what percent of that lift's 1RM it is (for example "70 lb · 14%"). The 1RM is your heaviest made single on that exercise in the last 12 months, bar and plates only. On **Build a max** you can start from a percent instead: tap one and it shows the chains and bands that come closest.
 
-### My programme says 25% chain. How much is that?
-Link: bands-and-chains.html#my-programme-says-25-chain-how-much-is-that
+### My program says 25% chain. How much is that?
+Link: bands-and-chains.html#my-program-says-25-chain-how-much-is-that
 
 Open **Build a max** and tap the percent under **Bands & chains**. It is a percent of your 1RM, your heaviest made single on that exercise in the last 12 months, bar and plates only. Powerlifter shows what that comes to (for example "25% of 1RM 400 lb = 100 lb"), then the **Closest chains** and the **Closest bands** for it, each with **Use**. A band with no lockout number for that lift is left out, and the screen names it. **Use** puts that kind on alone. To mix bands and chain, tap **Choose by hand**.
 
@@ -444,7 +446,7 @@ The timer runs on the clock, so its time stays right if you lock the phone or sw
 ### Why should I buy Plus?
 Link: powerlifter-plus.html#why-should-i-buy-plus
 
-Plus unlocks the extras listed below, and it's also how you support the app. Powerlifter is built independently by a lifter who uses it every training day. It took a great deal of work to make, and it has no ads, sells no data, and has no investors behind it. If it helps your training, Plus is what keeps it going and getting better.
+Plus unlocks some extras, and it's also how you support the app. Powerlifter is built independently by a lifter who uses it every training day. It took a great deal of work to make, and it has no ads, sells no data, and has no investors behind it. If it helps your training, Plus is what keeps it going and getting better.
 
 ### Do I have to pay to log workouts?
 Link: powerlifter-plus.html#do-i-have-to-pay-to-log-workouts
@@ -475,7 +477,7 @@ Google Play handles subscriptions. Cancel in the Play Store under **Payments & s
 ### I unlocked Plus once but I still have a subscription.
 Link: powerlifter-plus.html#i-unlocked-plus-once-but-i-still-have-a-subscription
 
-Unlocking Plus once doesn't cancel a subscription; you cancel it through Google Play. Powerlifter opens the Play subscription page right after the purchase so you can. If the purchase was pending and completes later, the page opens then, or the next time you open Data controls; until it's cancelled, Data controls shows **Cancel subscription** on the Powerlifter Plus row. Plus stays on either way.
+Unlocking Plus once doesn't cancel a subscription; you cancel it through Google Play. Powerlifter opens the Play subscription page right after the purchase so you can. If the purchase was pending and completes later, the page opens then, or the next time you open Data controls; until it's canceled, Data controls shows **Cancel subscription** on the Powerlifter Plus row. Plus stays on either way.
 
 ### What happens if my Plus ends?
 Link: powerlifter-plus.html#what-happens-if-my-plus-ends
@@ -529,7 +531,12 @@ Only with your permission, and only your **body weight**: to suggest your body w
 ### What does Powerlifter write to Health Connect?
 Link: body-weight-and-health-connect.html#what-does-powerlifter-write-to-health-connect
 
-One thing, and only if you allow it: **a body weight you type**. A weigh-in or **Body weight & Health Connect** saves it to Health Connect for that day. **Remove this weigh-in** deletes it. A number that came from Health Connect is never written back, and weights from your scale or other apps are never changed.
+Two things, and only if you allow them:
+
+- **A body weight you type.** A weigh-in or **Body weight & Health Connect** saves it to Health Connect for that day. **Remove this weigh-in** deletes it.
+- **Your workout, with heart rate,** if you have a Wear OS watch and turn on **Record in Health Connect**. It's off until you choose it. See "Can the watch save my workout to Health Connect?".
+
+A number that came from Health Connect is never written back, and records from your scale or other apps are never changed.
 
 ### I said no to Health Connect. How do I turn it on?
 Link: body-weight-and-health-connect.html#i-said-no-to-health-connect-how-do-i-turn-it-on

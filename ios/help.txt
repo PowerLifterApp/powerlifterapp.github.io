@@ -54,7 +54,7 @@ Tap the **gear** at the top left of Home, Progress or Library; its small square 
 ### How do I change the look, the logger, or the timer face?
 Link: getting-started.html#how-do-i-change-the-look-the-logger-or-the-timer-face
 
-Open **Appearance** from the **KG** or **LB** menu. In Timer only, the gear opens that same menu.
+Tap the **gear** at the top left of Home, Progress or Library, then **Appearance**. In Timer only it's the same gear.
 
 - **Style:** Standard, Iron or Clipboard.
 - **Logger:** Classic or Dock. Dock puts the big load up top, with Made and Miss in reach of your thumb.
@@ -99,7 +99,7 @@ Yes, with an AI assistant doing the conversion. There's no direct import from ot
 2. Tap **Copy prompt**, then paste it into ChatGPT, Claude or Gemini along with your file.
 3. Save what it returns as a `.json` file, then import it with **Import a Powerlifter file…**.
 
-Check a few sessions after importing. Importing the same file again adds nothing. A day that already has a workout is skipped, a day you logged in Powerlifter too, and the import says how many days it skipped, so import old history before you start logging. The assistant may ask you a question first (a unit, a date format); answer it rather than let it guess.
+Check a few sessions after importing. Importing the same file again adds nothing. A day that already has a workout is skipped, even one you logged in Powerlifter, and the import says how many days it skipped. So import old history before you start logging. The assistant may ask you a question first (a unit, a date format); answer it rather than let it guess.
 
 ## Logging a workout
 
@@ -403,8 +403,8 @@ Link: bands-and-chains.html#can-i-see-my-band-tension-as-a-percent-of-my-max
 
 Yes. When you add bands or chains to a setup, the screen shows the lockout total and what percent of that lift's 1RM it is (for example "70 lb · 14%"). The 1RM is your heaviest made single on that exercise in the last 12 months, bar and plates only. On **Build a max** you can start from a percent instead: tap one and it shows the chains and bands that come closest.
 
-### My programme says 25% chain. How much is that?
-Link: bands-and-chains.html#my-programme-says-25-chain-how-much-is-that
+### My program says 25% chain. How much is that?
+Link: bands-and-chains.html#my-program-says-25-chain-how-much-is-that
 
 Open **Build a max** and tap the percent under **Bands & chains**. It is a percent of your 1RM, your heaviest made single on that exercise in the last 12 months, bar and plates only. Powerlifter shows what that comes to (for example "25% of 1RM 400 lb = 100 lb"), then the **Closest chains** and the **Closest bands** for it, each with **Use**. A band with no lockout number for that lift is left out, and the screen names it. **Use** puts that kind on alone. To mix bands and chain, tap **Choose by hand**.
 
@@ -503,7 +503,7 @@ A Live Activity on the lock screen and Dynamic Island shows the next set, its pl
 ### Why should I buy Plus?
 Link: powerlifter-plus.html#why-should-i-buy-plus
 
-Plus unlocks the extras listed below, and it's also how you support the app. Powerlifter is built independently by a lifter who uses it every training day. It took a great deal of work to make, and it has no ads, sells no data, and has no investors behind it. If it helps your training, Plus is what keeps it going and getting better.
+Plus unlocks some extras, and it's also how you support the app. Powerlifter is built independently by a lifter who uses it every training day. It took a great deal of work to make, and it has no ads, sells no data, and has no investors behind it. If it helps your training, Plus is what keeps it going and getting better.
 
 ### Do I have to pay to log workouts?
 Link: powerlifter-plus.html#do-i-have-to-pay-to-log-workouts
@@ -519,7 +519,7 @@ Link: powerlifter-plus.html#what-does-plus-unlock
 - The **Scoreboard** and **Pad** timer faces
 - The other Home Screen icons
 
-The Watch app comes with Plus. Turn the others on in **Appearance**, from the **KG** or **LB** menu. The question about changing the look names each control.
+The Watch app comes with Plus. Turn the others on in **Appearance**, from the gear at the top left. The question about changing the look names each control.
 
 ### How do I buy or restore Plus?
 Link: powerlifter-plus.html#how-do-i-buy-or-restore-plus
@@ -539,7 +539,7 @@ Apple handles subscriptions. Cancel in **Settings → [your name] → Subscripti
 ### I unlocked Plus once but I still have a subscription.
 Link: powerlifter-plus.html#i-unlocked-plus-once-but-i-still-have-a-subscription
 
-Unlocking Plus once doesn't cancel a subscription; you cancel it through Apple. Powerlifter opens Apple's subscription page right after the purchase so you can. If a family organizer approves the purchase later, the page opens then, or the next time you open Data controls; until it's cancelled, Data controls shows **Cancel subscription** on the Powerlifter Plus row. If your subscription is shared with you through Family Sharing, the family member who pays for it cancels it, and Powerlifter doesn't ask you to. Plus stays on either way.
+Unlocking Plus once doesn't cancel a subscription; you cancel it through Apple. Powerlifter opens Apple's subscription page right after the purchase so you can. If a family organizer approves the purchase later, the page opens then, or the next time you open Data controls; until it's canceled, Data controls shows **Cancel subscription** on the Powerlifter Plus row. If your subscription is shared with you through Family Sharing, the family member who pays for it cancels it, and Powerlifter doesn't ask you to. Plus stays on either way.
 
 ### How do I get a refund?
 Link: powerlifter-plus.html#how-do-i-get-a-refund
@@ -640,7 +640,7 @@ Open **Data controls**. Under **iCloud** it says **Last synced** with a time or 
 
 - **Not synced yet** means this install hasn't finished a sync.
 - **Couldn't sync. It will try again.** usually just means no connection right now. There's nothing to do.
-- **iCloud storage is full.** means changes on this iPhone aren't backing up. See the next answer.
+- **iCloud storage is full.** means changes on this iPhone aren't backing up. See "What if my iCloud storage is full?".
 
 After a reinstall or on a new phone, your history can take a while to come down, and it arrives in batches. Until then, Home can show an empty log with **Getting your workouts from iCloud…**, and your library can show the same bar twice. Your workouts are safe in iCloud. Leave the doubles alone: they merge on their own once iCloud catches up.
 
@@ -724,7 +724,7 @@ None. The App Store label is **Data Not Collected**. There are no ads, analytics
 ### The app crashed or froze. How do I send a report?
 Link: privacy.html#the-app-crashed-or-froze-how-do-i-send-a-report
 
-iOS gives Powerlifter its crash and slowdown reports, and they stay on your iPhone. To send them, open **Data controls → Backup, import & export → Share diagnostics…** and email the file to support (address under Contact). The reports hold no workouts, and nothing is sent unless you send it.
+iOS gives Powerlifter its crash and slowdown reports, and they stay on your iPhone. To send them, open **Data controls → Backup, import & export → Share diagnostics…** and email the file to **powerlifterapp@mail.grokbot.com**. The reports hold no workouts, and nothing is sent unless you send it.
 
 ### Why does Powerlifter ask for my calendars, camera or Bluetooth?
 Link: privacy.html#why-does-powerlifter-ask-for-my-calendars-camera-or-bluetooth

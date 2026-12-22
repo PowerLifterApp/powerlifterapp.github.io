@@ -72,7 +72,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = PLSearch;
   function all(sel, el) { return Array.prototype.slice.call((el || doc).querySelectorAll(sel)); }
   function one(sel, el) { return (el || doc).querySelector(sel); }
   function make(tag, cls, text) { var el = doc.createElement(tag); if (cls) el.className = cls; if (text != null) el.textContent = text; return el; }
-  function keep(key, value) { if (preview) return; try { localStorage.setItem(key, value); sessionStorage.removeItem(key); } catch (e) {} }
+  function keep(key, value) { if (preview) return; try { localStorage.setItem(key, value); sessionStorage.removeItem(key); } catch (e) { /* storage is off: the choice lasts for this page */ } }
   function linkOf(e) { return e.target && e.target.closest ? e.target.closest('a') : null; }
 
   /* Appearance: Look (System, Light, Dark) and Style (Standard, Iron, Clipboard), as in the app. It lives in
@@ -129,18 +129,17 @@ if (typeof module !== 'undefined' && module.exports) module.exports = PLSearch;
   }
   var indexes = {};   /* index address -> its rows, ready to search (or the callbacks waiting for them) */
   var search = null;  /* the search field of the page now showing */
-  function loadIndex(then) {
+  function loadIndex(then) {   /* then(rows), or then(null) when the index did not load */
     var src = new URL(body.getAttribute('data-index'), location.href).href, held = indexes[src];
     if (held && held.rows) { then(held.rows); return; }
     if (held) { held.waiting.push(then); return; }
     held = indexes[src] = { waiting: [then] };
     var s = doc.createElement('script');
     s.src = src;
-    s.onload = function () {
-      held.rows = PLSearch.prepare(window.PL_INDEX || []);
-      held.waiting.forEach(function (f) { f(held.rows); });
-      held.waiting = [];
-    };
+    var give = function (rows) { held.waiting.splice(0).forEach(function (f) { f(rows); }); };
+    s.onload = function () { held.rows = PLSearch.prepare(window.PL_INDEX || []); give(held.rows); };
+    /* Not kept, so the next letter typed asks for it again. */
+    s.onerror = function () { delete indexes[src]; s.remove(); give(null); };
     doc.head.appendChild(s);
   }
   function initSearch() {
@@ -149,33 +148,43 @@ if (typeof module !== 'undefined' && module.exports) module.exports = PLSearch;
     if (!form) return;
     var input = one('input', form), panel = one('.results', form), base = body.getAttribute('data-base') || '';
     var shown = [], picked = -1;
-    var shut = function () { panel.hidden = true; form.classList.remove('open'); };
+    var open = function (yes) {
+      panel.hidden = !yes;
+      form.classList.toggle('open', yes);
+      input.setAttribute('aria-expanded', String(yes && shown.length > 0));
+    };
+    var shut = function () { pick(-1); open(false); };
+    /* The keyboard stays in the field; aria-activedescendant tells a screen reader which answer is picked. */
     var pick = function (n) {
       picked = n;
       shown.forEach(function (a, i) { a.setAttribute('aria-selected', String(i === n)); });
-      if (shown[n]) shown[n].scrollIntoView({ block: 'nearest' });
+      if (shown[n]) { input.setAttribute('aria-activedescendant', shown[n].id); shown[n].scrollIntoView({ block: 'nearest' }); }
+      else input.removeAttribute('aria-activedescendant');
+    };
+    var say = function (text) {
+      var none = make('div', 'none'), mail = make('a', 'btn', 'Email us');
+      none.appendChild(make('p', '', text)).setAttribute('role', 'status');
+      mail.href = body.getAttribute('data-mailto');
+      none.appendChild(mail);
+      panel.appendChild(none);
     };
     var render = function (rows) {
       var query = input.value.trim();
-      panel.textContent = ''; shown = []; picked = -1;
-      form.classList.toggle('open', !!query);
-      if (!query) { panel.hidden = true; return; }
-      var words = queryWords(query), found = PLSearch.find(query, rows);
-      if (!found.length) {
-        var none = make('div', 'none');
-        none.appendChild(make('p', '', 'No answer found for “' + query + '”.'));
-        var mail = make('a', 'btn', 'Email us'); mail.href = body.getAttribute('data-mailto');
-        none.appendChild(mail);
-        panel.appendChild(none);
-      }
-      found.slice(0, 12).forEach(function (r) {
-        var a = make('a', 'hit'); a.href = base + r.t + '.html#' + r.i; a.setAttribute('role', 'option');
+      panel.textContent = ''; shown = []; pick(-1);
+      if (!query) { open(false); return; }
+      var words = queryWords(query), found = rows ? PLSearch.find(query, rows) : [];
+      if (!rows) say('Search did not load. Check your connection and type again.');
+      else if (!found.length) say('No answer found for “' + query + '”.');
+      found.slice(0, 12).forEach(function (r, n) {
+        var a = make('a', 'hit'); a.id = 'hit-' + n; a.href = base + r.t + '.html#' + r.i; a.setAttribute('role', 'option');
         a.appendChild(make('small', '', r.s));
         a.appendChild(marked(make('b'), r.q, words));
         a.appendChild(marked(make('span'), snippet(r.x, words), words));
         panel.appendChild(a); shown.push(a);
       });
-      panel.hidden = false;
+      /* A list box may hold nothing but choices, so it is one only while it has some. */
+      if (shown.length) panel.setAttribute('role', 'listbox'); else panel.removeAttribute('role');
+      open(true);
     };
     var run = function () { loadIndex(render); };
     input.addEventListener('focus', function () { loadIndex(function (rows) { if (input.value.trim()) render(rows); }); });
@@ -200,7 +209,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = PLSearch;
   });
   doc.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') closePop();
-    if (e.key === '/' && search && !/^(INPUT|TEXTAREA)$/.test(doc.activeElement.tagName)) { e.preventDefault(); search.input.focus(); }
+    if (e.key === '/' && !e.metaKey && !e.ctrlKey && !e.altKey && search && !/^(INPUT|TEXTAREA)$/.test(doc.activeElement.tagName)) { e.preventDefault(); search.input.focus(); }
   });
 
   /* Topic pages: the chips filter by need; a link opens its answer. */
@@ -236,10 +245,15 @@ if (typeof module !== 'undefined' && module.exports) module.exports = PLSearch;
 
   /* Copy the address, or a link to one answer. */
   function copy(text, el, done) {
-    var label = el.textContent, finish = function () { el.textContent = done; setTimeout(function () { el.textContent = label; }, 1600); };
+    var finish = function () {
+      if (el.label == null) el.label = el.textContent;   /* a second tap finds "Copied" here, not the label */
+      clearTimeout(el.timer);
+      el.textContent = done;
+      el.timer = setTimeout(function () { el.textContent = el.label; }, 1600);
+    };
     var byHand = function () {
       var t = make('textarea'); t.value = text; body.appendChild(t); t.select();
-      try { if (doc.execCommand('copy')) finish(); } catch (e) {}
+      try { if (doc.execCommand('copy')) finish(); } catch (e) { /* refused: the label stays, so nothing claims it was copied */ }
       body.removeChild(t);
     };
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(finish, byHand);
@@ -313,7 +327,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports = PLSearch;
     var url = inPlace(linkOf(e), e);
     if (!url) return;
     e.preventDefault();
-    try { history.replaceState({ y: window.scrollY }, ''); } catch (x) {}
+    try { history.replaceState({ y: window.scrollY }, ''); } catch (x) { /* too many moves at once: Back opens at the top */ }
     go(url, { push: true });
   });
   window.addEventListener('popstate', function (e) {
