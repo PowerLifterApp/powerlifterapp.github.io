@@ -18,7 +18,8 @@
 --font-label:ui-rounded,"SF Pro Rounded","PL Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--label-weight:650;--label-size:13px;--label-case:none;--label-track:0;
 --font-num:ui-rounded,"SF Pro Rounded","PL Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 --plate:none;--caution:transparent;--caution-line:transparent;--stamp:transparent;--rivet:transparent;
---disc:#202023;--disc-rim:rgba(255,255,255,.20);--panel:var(--accent-soft);}
+--disc:#202023;--disc-rim:rgba(255,255,255,.20);--panel:var(--accent-soft);
+--sheen:rgba(255,255,255,.60);--lift:0 12px 18px rgba(60,25,10,.20);}
 @media (prefers-color-scheme:dark){:root:not([data-look="light"]),:root:not([data-look="light"]) .as-standard{color-scheme:dark;
 --made:#40d18c;--missed:#ff5959;
 --bg:#130d0b;
@@ -29,7 +30,8 @@
 --mark:rgba(255,122,71,.32);--focus:#ff7a47;
 --shadow:0 12px 34px rgba(0,0,0,.38);--inset:inset 0 1px 0 rgba(255,255,255,.08);
 --header-bg:rgba(26,16,13,.74);
---disc:#2f2f34;--disc-rim:rgba(255,255,255,.30);}}
+--disc:#2f2f34;--disc-rim:rgba(255,255,255,.30);
+--sheen:rgba(255,255,255,.07);--lift:0 14px 22px rgba(0,0,0,.45);}}
 :root[data-look="dark"],:root[data-look="dark"] .as-standard{color-scheme:dark;
 --made:#40d18c;--missed:#ff5959;
 --bg:#130d0b;
@@ -40,7 +42,8 @@
 --mark:rgba(255,122,71,.32);--focus:#ff7a47;
 --shadow:0 12px 34px rgba(0,0,0,.38);--inset:inset 0 1px 0 rgba(255,255,255,.08);
 --header-bg:rgba(26,16,13,.74);
---disc:#2f2f34;--disc-rim:rgba(255,255,255,.30);}
+--disc:#2f2f34;--disc-rim:rgba(255,255,255,.30);
+--sheen:rgba(255,255,255,.07);--lift:0 14px 22px rgba(0,0,0,.45);}
 :root[data-theme="iron"],.as-iron{color-scheme:light;
 --made:#00662e;--missed:#ad1212;--on-led:#fff;--page-move:0px;--page-in:.12s;
 --bg:#d1d4db;--wash:linear-gradient(180deg,rgba(255,255,255,.38),transparent 340px);
@@ -58,7 +61,8 @@
 --font-label:ui-monospace,"SF Mono",SFMono-Regular,"PL JetBrains Mono",Menlo,Consolas,monospace;--label-weight:600;--label-size:12px;--label-case:uppercase;--label-track:.07em;
 --font-num:ui-monospace,"SF Mono",SFMono-Regular,"PL JetBrains Mono",Menlo,Consolas,monospace;
 --plate:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cg stroke='%23ffffff' stroke-opacity='.75' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M4.500 10.500l6-6M19.500 25.500l6-6M19.500 4.500l6 6M4.500 19.500l6 6'/%3E%3C/g%3E%3C/svg%3E");--caution:transparent;--caution-line:transparent;--stamp:rgba(255,255,255,.9);--rivet:#f4f5f7;
---disc:#202023;--disc-rim:rgba(255,255,255,.28);--panel:var(--well);}
+--disc:#202023;--disc-rim:rgba(255,255,255,.28);--panel:var(--well);
+--sheen:rgba(255,255,255,.42);--lift:0 5px 5px rgba(0,0,0,.24);}
 @media (prefers-color-scheme:dark){:root[data-theme="iron"]:not([data-look="light"]),:root:not([data-look="light"]) .as-iron{color-scheme:dark;
 --made:#59f266;--missed:#ff3838;--on-led:rgba(0,0,0,.85);
 --bg:#0d0d0f;--wash:linear-gradient(180deg,rgba(255,184,31,.075),transparent 380px);
@@ -69,7 +73,8 @@
 --shadow:0 1px 0 rgba(0,0,0,.6);--inset:inset 0 1px 0 rgba(255,255,255,.075),inset 0 -2px 0 rgba(0,0,0,.55);
 --header-bg:rgba(13,13,15,.95);
 --plate:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cg stroke='%23ffffff' stroke-opacity='.055' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M4.500 10.500l6-6M19.500 25.500l6-6M19.500 4.500l6 6M4.500 19.500l6 6'/%3E%3C/g%3E%3C/svg%3E");--stamp:rgba(0,0,0,.9);--rivet:#2c2c31;
---disc:#2f2f34;}}
+--disc:#2f2f34;
+--sheen:rgba(255,255,255,.05);--lift:0 6px 6px rgba(0,0,0,.55);}}
 :root[data-theme="iron"][data-look="dark"],:root[data-look="dark"] .as-iron{color-scheme:dark;
 --made:#59f266;--missed:#ff3838;--on-led:rgba(0,0,0,.85);
 --bg:#0d0d0f;--wash:linear-gradient(180deg,rgba(255,184,31,.075),transparent 380px);
@@ -80,7 +85,8 @@
 --shadow:0 1px 0 rgba(0,0,0,.6);--inset:inset 0 1px 0 rgba(255,255,255,.075),inset 0 -2px 0 rgba(0,0,0,.55);
 --header-bg:rgba(13,13,15,.95);
 --plate:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cg stroke='%23ffffff' stroke-opacity='.055' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M4.500 10.500l6-6M19.500 25.500l6-6M19.500 4.500l6 6M4.500 19.500l6 6'/%3E%3C/g%3E%3C/svg%3E");--stamp:rgba(0,0,0,.9);--rivet:#2c2c31;
---disc:#2f2f34;}
+--disc:#2f2f34;
+--sheen:rgba(255,255,255,.05);--lift:0 6px 6px rgba(0,0,0,.55);}
 :root[data-theme="clipboard"],.as-clipboard{color-scheme:light;
 --made:#1f6b3d;--missed:#b81f1a;--on-led:#fff;--page-move:8px;--page-in:.22s;
 --bg:#e0cfad;--wash:linear-gradient(180deg,rgba(255,250,235,.50),transparent 460px);
@@ -98,7 +104,8 @@
 --font-label:"Marker Felt","PL Caveat Brush","Comic Sans MS",cursive;--label-weight:700;--label-size:16px;--label-case:none;--label-track:.01em;
 --font-num:"Chalkboard SE","PL Patrick Hand","Comic Sans MS",cursive;
 --plate:none;--caution:#e6b81a;--caution-line:rgba(230,184,26,.9);--stamp:transparent;--rivet:transparent;
---disc:#202023;--disc-rim:rgba(255,255,255,.20);--panel:color-mix(in srgb,var(--caution) 13%,transparent);}
+--disc:#202023;--disc-rim:rgba(255,255,255,.20);--panel:color-mix(in srgb,var(--caution) 13%,transparent);
+--sheen:rgba(255,255,255,.55);--lift:0 7px 9px rgba(80,60,30,.26);}
 @media (prefers-color-scheme:dark){:root[data-theme="clipboard"]:not([data-look="light"]),:root:not([data-look="light"]) .as-clipboard{color-scheme:dark;
 --made:#73d185;--missed:#ff6b5c;
 --bg:#171412;--wash:linear-gradient(180deg,rgba(125,98,50,.24),transparent 460px);
@@ -109,7 +116,8 @@
 --shadow:0 2px 0 rgba(0,0,0,.35),0 10px 24px rgba(0,0,0,.30);--inset:inset 0 0 0 3px #33291f,inset 0 0 0 4.250px rgba(196,155,30,.62);
 --header-bg:rgba(43,35,27,.96);
 --caution:#c9a11a;--caution-line:rgba(196,155,30,.75);
---disc:#2f2f34;--disc-rim:rgba(255,255,255,.30);}}
+--disc:#2f2f34;--disc-rim:rgba(255,255,255,.30);
+--sheen:rgba(255,255,255,.06);--lift:0 8px 11px rgba(0,0,0,.45);}}
 :root[data-theme="clipboard"][data-look="dark"],:root[data-look="dark"] .as-clipboard{color-scheme:dark;
 --made:#73d185;--missed:#ff6b5c;
 --bg:#171412;--wash:linear-gradient(180deg,rgba(125,98,50,.24),transparent 460px);
@@ -120,7 +128,8 @@
 --shadow:0 2px 0 rgba(0,0,0,.35),0 10px 24px rgba(0,0,0,.30);--inset:inset 0 0 0 3px #33291f,inset 0 0 0 4.250px rgba(196,155,30,.62);
 --header-bg:rgba(43,35,27,.96);
 --caution:#c9a11a;--caution-line:rgba(196,155,30,.75);
---disc:#2f2f34;--disc-rim:rgba(255,255,255,.30);}
+--disc:#2f2f34;--disc-rim:rgba(255,255,255,.30);
+--sheen:rgba(255,255,255,.06);--lift:0 8px 11px rgba(0,0,0,.45);}
 
 /* Powerlifter Help. Everything paints through the tokens above, so a Style is a block of tokens plus the few
    decorations at the end of this file (Iron's plate and bevels, Clipboard's clip, tape and pen). No framework. */
@@ -285,9 +294,11 @@ kbd{font:600 12px/1 var(--font-num);color:var(--ink2);border:1px solid var(--rul
 .mini b{display:block;font:var(--title-weight) 16px/1.200 var(--font-title)}
 .mini small{display:block;margin-top:4px;font:500 13px/1 var(--font-num);color:var(--ink2)}
 .doors{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.door{display:flex;flex-direction:column;gap:6px;padding:18px;color:var(--ink)}
+.door{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:6px 14px;padding:18px;color:var(--ink)}
+.door>*{grid-column:2}
+.door>.ic{grid-area:1/1/4/2}
 .door b{font:var(--card-weight) var(--card-size)/1.200 var(--font-card)}
-.door span{font-size:15px;line-height:1.400;color:var(--ink2)}
+.door>span:not(.ic){font-size:15px;line-height:1.400;color:var(--ink2)}
 .door em{display:flex;align-items:center;gap:6px;margin-top:auto;padding-top:8px;font:var(--label-weight) 13.500px/1 var(--font-num);font-style:normal;color:var(--accent)}
 .contact{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;padding:22px 24px;margin-top:44px}
 .contact h2{font:var(--card-weight) calc(var(--card-size) + 2px)/1.200 var(--font-card);margin:0 0 4px}
@@ -356,12 +367,14 @@ kbd{font:600 12px/1 var(--font-num);color:var(--ink2);border:1px solid var(--rul
 .prose ul{margin:0 0 12px;padding-left:22px}
 .prose li{margin:6px 0}
 
-/* The old front door */
-.choose{max-width:760px}
-.picks{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.pick{display:flex;flex-direction:column;gap:8px;padding:22px;color:var(--ink)}
-.pick b{font:var(--card-weight) calc(var(--card-size) + 4px)/1.200 var(--font-card)}
-.pick span{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:15.500px}
+/* The old front door: the Help home's header, and a card for each app with its phone and its watch */
+.choose .loaded{display:flex;flex-direction:column;justify-content:center}
+.choose h1{max-width:12em;margin-bottom:0}
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.pick{display:flex;flex-direction:column;gap:8px;padding-bottom:22px;overflow:hidden;color:var(--ink)}
+.pick>b{margin:12px 24px 0;font:var(--card-weight) calc(var(--card-size) + 4px)/1.200 var(--font-card)}
+.pick>b:first-child{margin-top:22px}
+.pick>span:last-child{display:flex;align-items:center;gap:8px;margin:0 24px;color:var(--accent);font-size:15.500px}
 
 @media (max-width:900px){
   .doc{grid-template-columns:minmax(0,1fr)}
@@ -439,7 +452,7 @@ kbd{font:600 12px/1 var(--font-num);color:var(--ink2);border:1px solid var(--rul
 
 /* The Help home's pictures (src/home/): the loaded bar in the header and a picture on each lifting topic. All paint
    with the Style's own tokens. Plate sizes and the bar are the apps' own bar art. */
-.page-home main{overflow-x:clip}
+.page-home main,.page-choose main{overflow-x:clip}
 .art{display:block;overflow:visible;color:color-mix(in srgb,var(--ink) 90%,var(--surface-solid))}
 .chain{color:color-mix(in srgb,var(--ink) 64%,var(--surface-solid))}
 .p45 .body{fill:var(--disc)}
@@ -454,20 +467,22 @@ kbd{font:600 12px/1 var(--font-num);color:var(--ink2);border:1px solid var(--rul
 
 /* The bar lies behind the header's words. On a wide page its shaft runs off the screen's right edge; on a tablet it
    is small, beside the heading; on a phone it is above the heading. */
-.rig{position:absolute;z-index:-1;top:0;bottom:0;right:calc((min(100vw,1100px) - 100vw)/2 - 18px);width:calc(330px + (100vw - min(100vw,1100px))/2);
+.rig{position:absolute;z-index:-1;top:0;bottom:-30px;right:calc((min(100vw,1100px) - 100vw)/2 - 18px);width:calc(360px + (100vw - min(100vw,1100px))/2);
   overflow:hidden;pointer-events:none}
-.rig .art{position:absolute;left:0;top:26px;height:289px;width:auto}
-[data-theme="iron"] .rig,[data-theme="clipboard"] .rig{right:0;width:372px}
+.rig .art{position:absolute;left:30px;top:26px;height:289px;width:auto;filter:drop-shadow(var(--lift))}
+[data-theme="iron"] .rig,[data-theme="clipboard"] .rig{right:0;bottom:0;width:402px}
 [data-theme="clipboard"] .rig{top:22px;bottom:7px;right:7px}
 [data-theme="iron"] .rig .art{top:34px;height:264px}
 [data-theme="clipboard"] .rig .art{top:20px;height:264px}
 @media (min-width:1100px){
   .loaded{min-height:326px}
+  .choose .loaded{min-height:352px}
   .loaded .search{max-width:640px}
-  .loaded .tries{max-width:680px}
+  .loaded .tries{max-width:640px}
 }
 @media (max-width:1099px){
-  .rig,[data-theme="iron"] .rig,[data-theme="clipboard"] .rig{left:auto;right:-18px;bottom:auto;width:240px;height:152px}
+  .rig,[data-theme="iron"] .rig,[data-theme="clipboard"] .rig{left:auto;right:-18px;bottom:auto;width:240px;height:182px}
+  [data-theme="iron"] .rig,[data-theme="clipboard"] .rig{height:152px}
   .rig .art,[data-theme="iron"] .rig .art,[data-theme="clipboard"] .rig .art{left:auto;right:0;top:22px;height:122px}
   [data-theme="iron"] .rig{right:0}
   [data-theme="clipboard"] .rig{right:7px}
@@ -491,8 +506,9 @@ kbd{font:600 12px/1 var(--font-num);color:var(--ink2);border:1px solid var(--rul
 @keyframes slide-on{from{transform:translateX(26px);opacity:0}50%{opacity:1}to{transform:none;opacity:1}}
 @keyframes hang{from{transform:translateY(-9px);opacity:0}to{transform:none;opacity:1}}
 
-.panel{display:grid;place-items:center;height:132px;padding:14px;overflow:hidden;color:var(--ink);background:var(--panel);border-bottom:var(--bw) solid var(--rule)}
-.panel .art{width:100%;height:104px}
+.panel{display:grid;place-items:center;height:132px;padding:14px;overflow:hidden;color:var(--ink);
+  background:radial-gradient(90% 115% at 50% 0,var(--sheen),transparent 72%),var(--panel);border-bottom:var(--bw) solid var(--rule)}
+.panel .art{width:100%;height:104px;filter:drop-shadow(0 4px 5px rgba(0,0,0,.16))}
 .t-chain .panel{place-items:start end;padding:12px 0 0}
 .t-chain .art{width:auto;height:120px}
 .plus{display:grid;place-items:center;width:68px;height:68px;border-radius:var(--r-badge);background:var(--accent-fill);color:var(--on-accent);box-shadow:0 0 0 12px var(--accent-soft)}
@@ -518,7 +534,7 @@ kbd{font:600 12px/1 var(--font-num);color:var(--ink2);border:1px solid var(--rul
 .ring .go{stroke:var(--accent);stroke-dasharray:70 100;stroke-linecap:round}
 .ring b{position:relative;font:800 24px/1 var(--font-num);letter-spacing:-.02em}
 .wrist{position:relative;display:flex;flex-direction:column;justify-content:center;gap:10px;width:106px;height:92px;padding:10px 9px;border:3px solid #55555c;border-radius:26px;
-  background:#0b0b0d;color:#fff;text-align:center}
+  background:#0b0b0d;color:#fff;text-align:center;box-shadow:var(--lift)}
 .wrist::before,.wrist::after{content:"";position:absolute;left:20px;right:20px;height:30px;background:color-mix(in srgb,var(--ink) 30%,transparent)}
 .wrist::before{bottom:calc(100% + 3px)}
 .wrist::after{top:calc(100% + 3px)}
@@ -529,6 +545,27 @@ kbd{font:600 12px/1 var(--font-num);color:var(--ink2);border:1px solid var(--rul
 .wrist .no{background:#3a1614;color:#ff7a70}
 .wrist.round{width:112px;height:112px;margin:-10px 0;padding:6px 11px 0;border-radius:50%}
 .wrist.round::before,.wrist.round::after{left:27px;right:27px}
+/* A phone, cut off by the foot of its panel. The iPhone's camera is a pill; the other's is a dot. */
+.pick .panel{grid-auto-flow:column;justify-content:center;gap:clamp(18px,4vw,38px);height:196px;padding:22px 16px 0}
+.pick .wrist::before,.pick .wrist::after{height:70px}
+.handset{position:relative;align-self:end;width:204px;height:174px;padding:36px 10px 0;border:4px solid #55555c;border-bottom:0;border-radius:32px 32px 0 0;
+  background:var(--bg);box-shadow:var(--lift)}
+.handset::before{content:"";position:absolute;left:50%;top:10px;width:54px;height:15px;border-radius:9px;background:#0b0b0d;transform:translateX(-50%)}
+.handset.android{border-radius:22px 22px 0 0}
+.handset.android::before{width:12px;height:12px;top:11px;border-radius:50%}
+/* A topic page opens with its title beside the picture its card has. */
+.banner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,43%);align-items:stretch;gap:0;min-height:150px;overflow:hidden}
+.banner>div{align-self:center;padding:20px 22px}
+.banner h1{font-size:clamp(26px,4.200vw,34px)}
+.banner .panel{height:auto;border-bottom:0;border-left:var(--bw) solid var(--rule)}
+.banner.t-chain .art{height:138px}
+.banner.glyph{grid-template-columns:minmax(0,1fr) 180px;min-height:132px}
+.badge{display:grid;place-items:center;width:80px;height:80px;border-radius:var(--r-badge);background:var(--accent-soft);color:var(--accent)}
+[data-theme="iron"] .badge{background:var(--surface);border:var(--bw) solid var(--edge);box-shadow:var(--inset)}
+[data-theme="iron"] .banner h1{font-size:clamp(21px,3.600vw,28px)}
+[data-theme="clipboard"] .banner h1{font-size:clamp(30px,5vw,40px)}
+[data-theme="clipboard"] .banner{padding:7px}
+[data-theme="clipboard"] .pick{padding:7px 7px 20px}
 [data-theme="iron"] .panel{box-shadow:inset 0 2px 5px rgba(0,0,0,.28)}
 [data-theme="iron"] .plus{box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -3px 0 rgba(0,0,0,.25)}
 [data-theme="iron"] .ring .go{stroke-linecap:butt}
@@ -562,6 +599,25 @@ kbd{font:600 12px/1 var(--font-num);color:var(--ink2);border:1px solid var(--rul
   .ring b{font-size:20px}
   .wrist{transform:scale(.86)}
   .plus{width:56px;height:56px;box-shadow:0 0 0 9px var(--accent-soft)}
+  /* The answers matter more here, so the picture stays beside the title, and the set list and the ramp narrow to fit. */
+  .banner{grid-template-columns:minmax(0,1fr) 138px;min-height:124px}
+  .banner>div{padding:14px 12px 16px 18px}
+  .banner .panel{padding:8px 10px}
+  .banner.t-chain .panel{padding:10px 0 0}
+  .banner.t-chain .art{height:90px}
+  .banner .set{gap:5px;padding:0 7px}
+  .banner .set>i:first-child{display:none}
+  .banner .ramp{gap:5px}
+  .banner .ramp i{width:16px}
+  .banner.glyph{grid-template-columns:minmax(0,1fr) 104px;min-height:104px}
+  .badge{width:60px;height:60px}
+  .pick .panel{height:176px;padding-top:14px}
+  .handset{width:182px;height:160px}
+}
+@media (max-width:350px){
+  .brand.tabbed span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .banner,.banner.glyph{grid-template-columns:minmax(0,1fr);min-height:0}
+  .banner .panel{display:none}
 }
 @media print{.rig,.panel{display:none}.loaded{min-height:0;padding-top:0}}
 
