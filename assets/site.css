@@ -168,7 +168,7 @@ mark{background:var(--mark);color:inherit;border-radius:3px}
 .top .wrap{display:flex;align-items:center;gap:10px;min-height:60px}
 .brand{display:flex;align-items:center;gap:10px;margin-right:auto;min-width:0;color:var(--ink);font:600 17px/1 var(--font-title)}
 .brand:hover{text-decoration:none}
-.brand img{border-radius:8px;flex:none}
+.brand img{border-radius:8px;flex:none;box-shadow:0 0 0 1px var(--rule)}
 .brand b{font-weight:800;color:var(--accent)}
 .brand small{font:var(--label-weight) 11.500px/1 var(--font-label);text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);
   border:var(--bw) solid var(--rule);border-radius:var(--r-chip);padding:5px 8px;white-space:nowrap}
@@ -315,10 +315,12 @@ kbd{font:600 12px/1 var(--font-num);color:var(--ink2);border:1px solid var(--rul
 .foot nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 
 /* Topic pages */
-.doc{display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px;align-items:start}
+.doc{display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;align-items:start}
+.doc .search{max-width:none}
 .doc>article{max-width:760px;width:100%;padding-top:22px}
 .side{position:sticky;top:82px;max-height:calc(100vh - 100px);overflow:auto;display:flex;flex-direction:column;gap:2px;padding:22px 0}
-.side a{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:min(var(--r-card),10px);color:var(--ink2);font:500 15.500px/1.300 var(--font-title)}
+.side a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:min(var(--r-card),10px);color:var(--ink2);font:500 15.500px/1.300 var(--font-title);text-wrap:balance}
+.side a:not(:has(.i)){padding-left:38px}
 .side a:hover{color:var(--ink);text-decoration:none;background:var(--accent-soft)}
 .side a[aria-current="page"]{color:var(--accent);background:var(--accent-soft);font-weight:var(--title-weight)}
 .crumbs{display:flex;align-items:center;gap:6px;margin:20px 2px 16px;font:var(--label-weight) 13px/1.200 var(--font-num);color:var(--ink2)}
@@ -355,12 +357,15 @@ kbd{font:600 12px/1 var(--font-num);color:var(--ink2);border:1px solid var(--rul
 .permalink{margin-left:auto;font:var(--label-weight) 13px/1 var(--font-num)}
 .guide .qa>summary{font-size:calc(var(--title-size) + 2px)}
 .pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
-.pager a{display:flex;flex-direction:column;gap:4px;padding:14px 18px;color:var(--ink)}
-.pager .next{text-align:right}
+.pager a{display:flex;align-items:center;gap:14px;padding:14px 16px;color:var(--ink)}
+.pager a>span:not(.ic){display:flex;flex-direction:column;gap:4px;min-width:0}
+.pager .next{justify-content:flex-end;text-align:right}
 .pager small{font:var(--label-weight) 12px/1 var(--font-label);text-transform:uppercase;letter-spacing:.06em;color:var(--ink2)}
 .pager b{font:var(--card-weight) var(--card-size)/1.200 var(--font-card)}
-.page-all .cap,.page-kind .cap{margin-top:30px}
-.prose{padding:8px 24px 24px}
+/* A topic's heading on a page that holds several: something to find while scrolling a long page. */
+.sect{display:flex;align-items:center;gap:12px;margin:40px 0 14px;font:var(--card-weight) 23px/1.200 var(--font-card);color:var(--ink)}
+.sect .ic{width:38px;height:38px}
+.prose{padding:22px 24px 24px}
 .prose h2{font:var(--card-weight) 23px/1.200 var(--font-card);margin:30px 0 8px}
 .prose h3{font:var(--title-weight) var(--title-size)/1.300 var(--font-title);margin:22px 0 6px}
 .prose p{margin:0 0 12px}
@@ -388,8 +393,10 @@ kbd{font:600 12px/1 var(--font-num);color:var(--ink2);border:1px solid var(--rul
   .brand small{display:none}
   .qa>summary,.row{padding:15px 16px}
   .answer{padding:2px 16px 16px}
-  .prose{padding:4px 18px 20px}
+  .prose{padding:18px 18px 20px}
   .chip.quiet{margin-left:0}
+  .pager .ic,.page-all .doc-head .ic{display:none}
+  .pager a{align-items:flex-start}
   .tries{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-18px;padding-right:18px;-webkit-overflow-scrolling:touch}
   .tries::-webkit-scrollbar{display:none}
   .tries>*{flex:none}
